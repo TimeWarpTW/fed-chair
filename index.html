@@ -143,6 +143,15 @@ td.n,th.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
 .foot{font-size:14px;color:var(--mute);grid-column:1/-1}.foot.copy{margin-top:-6px;font-size:13px}
 .over{position:fixed;inset:0;background:#14213d99;display:none;align-items:flex-start;justify-content:center;padding:16px;z-index:9;overflow-y:auto}
 .over.on{display:flex}
+.ch{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:6px 0 12px}
+.ch span{background:var(--soft);border-radius:10px;padding:6px 10px;font-size:15px;line-height:1.3}
+.ch i{font-style:normal;color:var(--mute);font-weight:800}
+.ch .dn{background:#dff5e8;color:#0d6b40;font-weight:700}.ch .up{background:#ffe0e4;color:#a3132a;font-weight:700}
+.tl h3{margin:18px 0 2px;font-size:20px}.tl h4{margin:10px 0 0;font-size:16px}.tl p{margin:4px 0}
+.tl table{border-collapse:collapse;width:100%;margin:8px 0 14px;font-size:15px}.tl th,.tl td{border-bottom:1px solid #dde3ef;padding:8px 6px;text-align:left}
+.tl .note{background:#fff6d6;border-radius:12px;padding:10px 12px;font-size:15px}
+.linkb{background:none;border:0;color:var(--band);text-decoration:underline;font:inherit;font-weight:600;padding:0;min-height:0;cursor:pointer}
+
 .card{margin:auto 0;background:#fff;border-radius:18px;max-width:640px;width:100%;padding:24px;box-shadow:0 10px 40px #0004}
 .card h2{font-size:32px;line-height:1.1;margin:0 0 10px}
 .card ol{padding-left:1.3em;margin:0 0 12px}
@@ -173,7 +182,7 @@ td.n,th.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
   </div>
   <div class="tr">
     <div class="mtg"><span>Meeting</span><b id="mtg">1 of 16</b><div class="prog" id="prog"></div><span class="lvchip" id="lvchip">Medium level</span></div>
-    <button class="help" id="sndBtn" aria-pressed="true">Sound: on</button><button class="help" id="howBtn">How to play</button>
+    <button class="help" id="sndBtn" aria-pressed="true">Sound: on</button><button class="help" id="howBtn">How to play</button><button class="help" id="toolsBtn">The Fed's tools</button>
   </div>
 </header>
 <div class="scene" id="scene"></div>
@@ -226,6 +235,45 @@ td.n,th.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
   <p class="foot">A simple teaching model, not a real forecast. Each new term brings different news. <button id="restart" style="min-height:40px;font-size:14px">Start a new term</button></p>
   <p class="foot copy">&copy; 2026 TimeWarpTW. All rights reserved. Free to play, not to copy or re-post.</p>
 </main>
+<div class="over" id="toolsBox" role="dialog" aria-modal="true" aria-labelledby="th"><div class="card tl">
+  <h2 id="th">How the Fed's tools work</h2>
+  <p>The Fed can't set prices or hire workers. It changes how much <b>money banks have to lend</b> and how <b>expensive borrowing</b> is. That changes how much people and businesses spend, and spending drives both <b>jobs</b> and <b>prices</b>.</p>
+  <p>Every tool works the same basic way. <b>Tighter</b> money slows spending, which brings inflation down but costs jobs. <b>Easier</b> money speeds up spending, which creates jobs but can push prices up.</p>
+
+  <h3>1. Buying and selling Treasury bonds</h3>
+  <p>This is called <b>open market operations</b>, and it's the Fed's most-used tool.</p>
+  <h4>Buying bonds (easier money)</h4>
+  <div class="ch"><span>Fed buys bonds from banks</span><i>→</i><span>Banks get new money to lend</span><i>→</i><span>Loan and mortgage rates fall</span><i>→</i><span>People and businesses borrow and spend more</span><i>→</i><span class="up">Inflation goes up</span><i>→</i><span class="dn">Unemployment goes down</span></div>
+  <h4>Selling bonds (tighter money)</h4>
+  <div class="ch"><span>Fed sells bonds to banks</span><i>→</i><span>Banks pay with money they could have lent</span><i>→</i><span>Loan rates rise</span><i>→</i><span>Spending slows</span><i>→</i><span class="dn">Inflation goes down</span><i>→</i><span class="up">Unemployment goes up</span></div>
+
+  <h3>2. Raising or lowering the discount rate</h3>
+  <p>The <b>discount rate</b> is the interest rate the Fed charges banks when they borrow from it directly. Banks pass that cost on to their customers.</p>
+  <h4>Raising the rate (tighter money)</h4>
+  <div class="ch"><span>Borrowing costs banks more</span><i>→</i><span>Banks charge more for car loans, mortgages and business loans</span><i>→</i><span>People and businesses borrow and spend less</span><i>→</i><span class="dn">Inflation goes down</span><i>→</i><span class="up">Unemployment goes up</span></div>
+  <h4>Lowering the rate (easier money)</h4>
+  <div class="ch"><span>Borrowing is cheaper for banks</span><i>→</i><span>Loans get cheaper for everyone</span><i>→</i><span>More buying, building and hiring</span><i>→</i><span class="up">Inflation goes up</span><i>→</i><span class="dn">Unemployment goes down</span></div>
+  <p class="note"><b>In this game:</b> the "interest rate" you set stands for the Fed's main rate, the <b>federal funds rate</b> (what banks charge each other for overnight loans). In real life the discount rate moves up and down with it, so they work the same way.</p>
+
+  <h3>3. Raising or lowering the reserve requirement</h3>
+  <p>The <b>reserve requirement</b> (or reserve ratio) is the share of customers' deposits a bank must keep and can't lend out.</p>
+  <h4>Raising it (tighter money)</h4>
+  <div class="ch"><span>Banks must hold back more of each deposit</span><i>→</i><span>Less money to lend</span><i>→</i><span>Fewer loans, less spending</span><i>→</i><span class="dn">Inflation goes down</span><i>→</i><span class="up">Unemployment goes up</span></div>
+  <h4>Lowering it (easier money)</h4>
+  <div class="ch"><span>Banks can lend more of each deposit</span><i>→</i><span>More loans</span><i>→</i><span>More spending</span><i>→</i><span class="up">Inflation goes up</span><i>→</i><span class="dn">Unemployment goes down</span></div>
+  <p class="note">This tool is very strong and hard to fine-tune, so the real Fed rarely uses it. Since 2020 the actual requirement has been 0%. The game lets you try it anyway.</p>
+
+  <h3>Quick summary</h3>
+  <table><tr><th>Tool</th><th>Move</th><th>Inflation</th><th>Unemployment</th></tr>
+  <tr><td>Treasury bonds</td><td>Buy</td><td>▲ up</td><td>▼ down</td></tr>
+  <tr><td>Treasury bonds</td><td>Sell</td><td>▼ down</td><td>▲ up</td></tr>
+  <tr><td>Discount / interest rate</td><td>Lower</td><td>▲ up</td><td>▼ down</td></tr>
+  <tr><td>Discount / interest rate</td><td>Raise</td><td>▼ down</td><td>▲ up</td></tr>
+  <tr><td>Reserve requirement</td><td>Lower</td><td>▲ up</td><td>▼ down</td></tr>
+  <tr><td>Reserve requirement</td><td>Raise</td><td>▼ down</td><td>▲ up</td></tr></table>
+  <p>These effects take time, often 6 months to 2 years in real life (a few meetings in the game). That's why a Fed chair has to plan ahead.</p>
+  <button class="go" id="toolsClose">Got it</button>
+</div></div>
 <div class="over" id="howTo" role="dialog" aria-modal="true" aria-labelledby="hh"><div class="card">
   <h2 id="hh">How to play</h2>
   <ol>
@@ -236,7 +284,7 @@ td.n,th.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
     <li>Changes take a few meetings to work. Plan ahead!</li>
     <li>On <b>Medium</b> and <b>Hard</b> you get two more tools: <b>buying or selling Treasury bonds</b>, and the <b>reserve requirement</b> for banks.</li>
   </ol>
-  <p>Stay close to both goals and you'll be reappointed.</p>
+  <p>Stay close to both goals and you'll be reappointed. <button class="linkb" id="toolsLink">How do the Fed's tools affect inflation and jobs?</button></p>
   <b>Choose a level</b>
   <div class="lv" id="lv"></div>
   <button class="go" id="startBtn">Start my term</button>
@@ -256,17 +304,17 @@ const EVENTS=[
  {h:"Recession overseas hurts exports",p:"Other countries are buying less from us. Factories expect a weak year.",d:[-0.5,-0.7,-0.4]},
  {h:"Workers get more productive",p:"New tools help people make more, which holds down costs.",s:[-0.4,-0.4,-0.3],d:[0.2,0.2]},
  {h:"Stock market hits record highs",p:"People feel richer and spend more.",d:[0.5,0.5,0.3],s:[0,0.1,0.1]},
- {h:"AI chip shortage raises tech prices",p:"Data centers are buying up computer chips, so phones, laptops and cloud services cost more.",s:[0.35,0.3,0.15],d:[0.2,0.1],pk:"chip",real:"Oct 2026"},
- {h:"Overseas fuel exports halted; gas prices climb",p:"A big exporter is keeping its gasoline and diesel at home. Gas and shipping cost more here.",s:[0.6,0.35],d:[-0.2,-0.1],pk:"oil",real:"Oct 2026"},
- {h:"AI stocks tumble as borrowing gets costly",p:"Building data centers takes lots of borrowed money. Investors are worried, and tech companies slow their hiring.",d:[-0.5,-0.4,-0.1],pk:"slide",real:"Oct 2026"},
- {h:"Economy grows faster than expected",p:"The economy grew at a 3.4% yearly pace. Businesses are busy, but a hot economy can push prices up.",d:[0.6,0.4],s:[0.1,0.2,0.1],pk:"gdp",real:"Oct 2026"},
- {h:"Mortgage rates top 7% and home permits drop",p:"Fewer people can afford a home loan. Builders are pulling back.",d:[-0.5,-0.5,-0.2],pk:"house",real:"Nov 2026"},
- {h:"Holiday shoppers hunt for bargains",p:"People are still shopping, but they pick cheaper items and spend less per trip.",d:[-0.3,-0.2],s:[-0.15,-0.1],pk:"shop",real:"Nov 2026"},
- {h:"Consumer confidence jumps",p:"People feel the best about the economy in almost two years and plan to spend more.",d:[0.5,0.4,0.1],s:[0,0.1],pk:"mood",real:"Nov 2026"},
- {h:"Surprise: the economy lost jobs last month",p:"Employers cut 6,000 jobs when experts expected gains. Hiring is stalling.",d:[-0.6,-0.4,-0.2],pk:"jobs",real:"Dec 2026"},
- {h:"Paychecks fall behind prices",p:"Prices are rising faster than wages, so families can buy less and spend more carefully.",d:[-0.4,-0.3],s:[0,-0.1],pk:"wage",real:"Dec 2026"},
- {h:"Oil slips below $90 as world demand cools",p:"Countries are buying less fuel. Cheaper oil brings gas prices down a little.",s:[-0.4,-0.3,-0.1],d:[0.1],pk:"oildown",real:"Dec 2026"},
- {h:"War damage cuts overseas oil output",p:"Fighting has knocked out about a quarter of one country's oil production, keeping fuel expensive.",s:[0.7,0.45,0.2],d:[-0.25,-0.2],pk:"oil",real:"Dec 2026"}
+ {h:"AI chip shortage raises tech prices",p:"Data centers are buying up computer chips, so phones, laptops and cloud services cost more.",s:[0.35,0.3,0.15],d:[0.2,0.1],pk:"chip",m:"2026-10"},
+ {h:"Overseas fuel exports halted; gas prices climb",p:"A big exporter is keeping its gasoline and diesel at home. Gas and shipping cost more here.",s:[0.6,0.35],d:[-0.2,-0.1],pk:"oil",m:"2026-10"},
+ {h:"AI stocks tumble as borrowing gets costly",p:"Building data centers takes lots of borrowed money. Investors are worried, and tech companies slow their hiring.",d:[-0.5,-0.4,-0.1],pk:"slide",m:"2026-10"},
+ {h:"Economy grows faster than expected",p:"The economy grew at a 3.4% yearly pace. Businesses are busy, but a hot economy can push prices up.",d:[0.6,0.4],s:[0.1,0.2,0.1],pk:"gdp",m:"2026-10"},
+ {h:"Mortgage rates top 7% and home permits drop",p:"Fewer people can afford a home loan. Builders are pulling back.",d:[-0.5,-0.5,-0.2],pk:"house",m:"2026-11"},
+ {h:"Holiday shoppers hunt for bargains",p:"People are still shopping, but they pick cheaper items and spend less per trip.",d:[-0.3,-0.2],s:[-0.15,-0.1],pk:"shop",m:"2026-11"},
+ {h:"Consumer confidence jumps",p:"People feel the best about the economy in almost two years and plan to spend more.",d:[0.5,0.4,0.1],s:[0,0.1],pk:"mood",m:"2026-11"},
+ {h:"Surprise: the economy lost jobs last month",p:"Employers cut 6,000 jobs when experts expected gains. Hiring is stalling.",d:[-0.6,-0.4,-0.2],pk:"jobs",m:"2026-12"},
+ {h:"Paychecks fall behind prices",p:"Prices are rising faster than wages, so families can buy less and spend more carefully.",d:[-0.4,-0.3],s:[0,-0.1],pk:"wage",m:"2026-12"},
+ {h:"Oil slips below $90 as world demand cools",p:"Countries are buying less fuel. Cheaper oil brings gas prices down a little.",s:[-0.4,-0.3,-0.1],d:[0.1],pk:"oildown",m:"2026-12"},
+ {h:"War damage cuts overseas oil output",p:"Fighting has knocked out about a quarter of one country's oil production, keeping fuel expensive.",s:[0.7,0.45,0.2],d:[-0.25,-0.2],pk:"oil",m:"2026-12"}
 ];
 const sc=(bg,inner)=>`<svg viewBox="0 0 320 150" preserveAspectRatio="xMidYMid meet" aria-hidden="true"><rect x="-600" width="1520" height="150" fill="${bg}"/>${inner}</svg>`;
 const T=(x,y,s,c,t,w)=>`<text x="${x}" y="${y}" text-anchor="middle" font-family="Lexend,sans-serif" font-size="${s}" font-weight="${w||800}" fill="${c}">${t}</text>`;
@@ -301,7 +349,10 @@ PICS.cyber=sc("#0b1326",`${Array.from({length:7},(_,r)=>T(160,20+r*19,14,"#3fcf9
 PICS.war=sc("#fbe7d0",`<rect x="-600" y="122" width="1520" height="28" fill="#d9b07c"/><rect x="40" y="58" width="56" height="66" rx="6" fill="#14213d"/><rect x="40" y="70" width="56" height="5" fill="#ffd23f"/><rect x="40" y="104" width="56" height="5" fill="#ffd23f"/>${T(68,96,12,"#fff","OIL")}${[0,1,2,3,4].map(i=>`<path d="M${130+i*10} 122 q${-6+i*3} -40 ${-2+i*2} -66" stroke="#c99a1e" stroke-width="4" fill="none"/><ellipse cx="${128+i*10+(i-2)*2}" cy="${52}" rx="5" ry="12" fill="#e0b13c"/>`).join("")}<path d="M246 120 v-80 m-22 26 l22 -28 l22 28" stroke="#dc2f45" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/>${T(246,138,13,"#14213d","PRICES",700)}`);
 PICS.crash=sc("#1a0d14",`${[40,70,100,130].map(y=>`<line x1="20" x2="300" y1="${y}" y2="${y}" stroke="#ffffff22"/>`).join("")}<path d="M24 34 L70 40 L104 30 L140 46 L170 44 L196 86 L224 78 L262 124 L292 132" stroke="#ff4d63" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M276 116 L294 134 L270 138" stroke="#ff4d63" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>${T(84,120,26,"#ff4d63","−30%")}`);
 const EVPIC0=["oil","bank","ai","shop","house","tariff","port","globe","gears","stocks"],EMPIC=["virus","storm","cyber","war","crash"];
-EVENTS.forEach((e,i)=>{e.pk=e.pk||EVPIC0[i]});EMERG.forEach((e,i)=>{e.pk=EMPIC[i]});
+EVENTS.forEach((e,i)=>{e.pk=e.pk||EVPIC0[i]});
+const MONS=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+const mLab=m=>{const x=/^(\d{4})-(\d{2})$/.exec(m||"");return x?MONS[+x[2]-1]+" "+x[1]:""};
+EVENTS.forEach(e=>{if(e.m)e.real=mLab(e.m)});EMERG.forEach((e,i)=>{e.pk=EMPIC[i]});
 const UP=(x,y,c)=>`<path d="M${x} ${y+34} v-58 m-18 22 l18 -24 l18 24" stroke="${c}" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`;
 const DN=(x,y,c)=>`<path d="M${x} ${y-34} v58 m-18 -22 l18 24 l18 -24" stroke="${c}" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`;
 PICS.chip=sc("#14213d",`${[0,1,2,3,4,5].map(i=>`<rect x="${58+i*18}" y="18" width="6" height="18" fill="#c9a227"/><rect x="${58+i*18}" y="122" width="6" height="18" fill="#c9a227"/><rect x="34" y="${42+i*14}" width="18" height="6" fill="#c9a227"/><rect x="164" y="${42+i*14}" width="18" height="6" fill="#c9a227"/>`).join("")}<rect x="52" y="36" width="112" height="86" rx="8" fill="#2c3e66" stroke="#7aa7ff" stroke-width="3"/><rect x="74" y="56" width="68" height="46" rx="4" fill="#1e2c4c"/>${T(108,86,18,"#7aa7ff","AI")}<g class="bob" style="transform-origin:250px 40px"><path d="M214 56 h62 l14 18 l-14 18 h-62 z" fill="#ffd23f"/><circle cx="224" cy="74" r="5" fill="#14213d"/>${T(254,81,18,"#14213d","$$$")}</g>${UP(252,118,"#ff4d63")}`);
@@ -337,7 +388,8 @@ const money=b=>"$"+(Math.abs(b)>=1000?(Math.abs(b)/1000).toFixed(1)+"T":Math.abs
 let pickB=0,pickRR=RR0;
 const toolsOn=()=>!!LV().tools;
 const fx=v=>v.toFixed(2)+"%",f1=v=>v.toFixed(1)+"%";
-const lab=q=>(2027+Math.floor(q/4))+" Q"+((q%4+4)%4+1);
+const Q0=()=>S&&S.q0!=null?S.q0:(2027*4);
+const lab=q=>{const t=Q0()+q;return Math.floor(t/4)+" Q"+(t%4+1)};
 const $=id=>document.getElementById(id);
 let S,pick=0;
 function rng(){S.seed=S.seed*16807%2147483647;return S.seed/2147483647}
@@ -345,9 +397,23 @@ function noise(sd){return (rng()+rng()+rng()+rng()-2)*sd*1.7}
 function fresh(){
   S={seed:(Date.now()%2147483646)+1,q:0,ev:[],log:[],over:false,lvl,
     hist:[{q:-4,r:3.75,pi:4.6,u:3.6,e:3.4},{q:-3,r:4.25,pi:4.1,u:3.7,e:3.2},{q:-2,r:4.5,pi:3.7,u:3.9,e:3.1},{q:-1,r:4.5,pi:3.4,u:4.0,e:3.0}]};
-  const pool=EVENTS.map((e,i)=>i);
-  const L=LV(),gap=Math.floor(15/L.n);
-  for(let k=0;k<L.n;k++){const j=Math.floor(rng()*pool.length);S.ev.push({i:pool.splice(j,1)[0],at:1+k*gap+Math.floor(rng()*2)})}
+  const d=new Date();S.q0=d.getFullYear()*4+Math.floor(d.getMonth()/3)+1;
+  pickEvents();
+}
+function mNum(m){const x=/^(\d{4})-(\d{2})$/.exec(m||"");return x?(+x[1])*12+(+x[2])-1:null}
+function pickEvents(){
+  const L=LV(),gap=Math.floor(15/L.n),d=new Date(),nowM=d.getFullYear()*12+d.getMonth();
+  const shuf=a=>{for(let i=a.length-1;i>0;i--){const j=Math.floor(rng()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+  const ids=ALL.map((e,i)=>i).filter(i=>!ALL[i].em);
+  const age=i=>{const m=mNum(ALL[i].m);return m==null?null:nowM-m};
+  // news from the last 3 months first, then newer-to-older real news, then the classic stories
+  const recent=shuf(ids.filter(i=>{const a=age(i);return a!=null&&a>=0&&a<=3}));
+  const older=ids.filter(i=>{const a=age(i);return a!=null&&a>3}).sort((x,y)=>age(x)-age(y)).slice(0,Math.max(0,L.n-recent.length-1));
+  const classic=shuf(ids.filter(i=>age(i)==null));
+  const order=recent.concat(older,classic);
+  S.ev=[];
+  const picks=order.slice(0,L.n);shuf(picks);
+  picks.forEach((i,k)=>S.ev.push({i,at:1+k*gap+Math.floor(rng()*2)}));
   if(L.em)S.ev.push({i:EVENTS.length+Math.floor(rng()*EMERG.length),at:3+Math.floor(rng()*9)});
 }
 function shocks(q){let d=0,s=0;for(const v of S.ev){const e=ALL[v.i],k=q-v.at;if(k>=0){d+=(e.d||[])[k]||0;s+=(e.s||[])[k]||0}}const c=LV().sc;return{d:d*c,s:s*c}}
@@ -572,7 +638,7 @@ function draw(){
   o+=`<rect x="${X(S.q-0.5)}" y="${T}" width="${Math.max(0,X(TERM-1)-X(S.q-0.5))}" height="${H-T-B}" fill="var(--soft)"/>`;
   for(let v=0;v<=mx;v+=2)o+=`<line x1="${L}" x2="${W-R}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--rule)"/><text x="${L-6}" y="${Y(v)+5}" text-anchor="end">${v}%</text>`;
   const tk=(W-L-R)/(TERM+3)<34?4:2;
-  for(let q=-4;q<TERM;q+=tk)o+=`<text x="${X(q)}" y="${H-8}" text-anchor="middle">${tk===4?(2027+Math.floor(q/4)):"'"+String(27+Math.floor(q/4)).slice(-2)+" Q"+((q%4+4)%4+1)}</text>`;
+  for(let q=-4;q<TERM;q+=tk)o+=`<text x="${X(q)}" y="${H-8}" text-anchor="middle">${tk===4?Math.floor((Q0()+q)/4):"'"+String(Math.floor((Q0()+q)/4)).slice(-2)+" Q"+((Q0()+q)%4+1)}</text>`;
   o+=`<line x1="${X(-0.5)}" x2="${X(-0.5)}" y1="${T}" y2="${H-B}" stroke="var(--mute)" stroke-dasharray="3 4"/>`;
   const path=k=>h.map((x,i)=>(i?"L":"M")+X(x.q).toFixed(1)+" "+Y(x[k]).toFixed(1)).join("");
   const stepP=h.map((x,i)=>(i?`H${X(x.q-0.5).toFixed(1)}V${Y(x.r).toFixed(1)}`:`M${X(x.q-0.5).toFixed(1)} ${Y(x.r).toFixed(1)}`)).join("")+`H${X(h[h.length-1].q+0.5).toFixed(1)}`;
@@ -688,11 +754,31 @@ function lvUI(){
 $("lv").addEventListener("click",e=>{const b=e.target.closest("button");if(b){lvPick=b.dataset.l;lvUI()}});
 const showHow=()=>{lvPick=S&&S.lvl||lvl;lvUI();$("howTo").classList.add("on");$("startBtn").focus()};
 $("howBtn").addEventListener("click",showHow);
+let toolsFrom=null;
+const showTools=from=>{toolsFrom=from||null;if(from)$(from).classList.remove("on");$("toolsBox").classList.add("on");$("toolsClose").focus({preventScroll:true});$("toolsBox").scrollTop=0};
+const hideTools=()=>{$("toolsBox").classList.remove("on");if(toolsFrom){$(toolsFrom).classList.add("on");toolsFrom=null;$("startBtn").focus()}else $("toolsBtn").focus()};
+$("toolsBtn").addEventListener("click",()=>showTools());
+$("toolsLink").addEventListener("click",()=>showTools("howTo"));
+$("toolsClose").addEventListener("click",hideTools);
+$("toolsBox").addEventListener("click",ev=>{if(ev.target.id==="toolsBox")hideTools()});
+document.addEventListener("keydown",ev=>{if(ev.key==="Escape"&&$("toolsBox").classList.contains("on"))hideTools()});
 $("startBtn").addEventListener("click",()=>{$("howTo").classList.remove("on");if(lvPick!==(S.lvl||"medium")){lvl=lvPick;try{localStorage.setItem("fedLevel",lvl)}catch(e){}restart()}});
 const restart=()=>{if(busy)return;anim=null;showD=false;busy=false;$("explain").classList.remove("on");open="";fresh();pick=last().r;pickB=0;pickRR=gRR(last());$("after").textContent="";$("over").classList.remove("on");render()};
 $("restart").addEventListener("click",restart);
 $("again").addEventListener("click",restart);
-function start(d){if(d&&d.hist&&d.log){S=d;S.over=!!d.over||S.q>=TERM}else{fresh();showHow()}pick=last().r;pickB=0;pickRR=gRR(last());render()}
+function start(d){if(d&&d.hist&&d.log){S=d;S.ev=(S.ev||[]).filter(v=>ALL[v.i]);S.over=!!d.over||S.q>=TERM}else{fresh();showHow()}pick=last().r;pickB=0;pickRR=gRR(last());render()}
+// Newer real-news stories live in news.json next to the game (on the website). If it can't be loaded, the built-in stories are used.
+function addStories(list){
+  const num=a=>Array.isArray(a)?a.slice(0,4).map(x=>Math.max(-1.5,Math.min(1.5,+x||0))):[];
+  const have=new Set(ALL.map(e=>e.h));let n=0;
+  for(const x of list||[]){
+    if(!x||typeof x.h!=="string"||typeof x.p!=="string"||mNum(x.m)==null||have.has(x.h))continue;
+    ALL.push({h:x.h.slice(0,90),p:x.p.slice(0,240),d:num(x.d),s:num(x.s),pk:PICS[x.pk]?x.pk:"quiet",m:x.m,real:mLab(x.m)});have.add(x.h);n++}
+  return n}
+fetch("news.json",{cache:"no-cache"}).then(r=>r.ok?r.json():null).then(j=>{
+  if(!j||!addStories(j.stories))return;
+  if(S&&S.q===0&&!S.over&&!busy){pickEvents();render()}
+}).catch(()=>{});
 window.claude?.hot?.snapshot?.(()=>S);
 window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data??{});
 }

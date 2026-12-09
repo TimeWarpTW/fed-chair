@@ -1,0 +1,175 @@
+{
+ "about": "Real-news stories for You're the Fed Chair Chief. m = month of the real news (YYYY-MM). d = effect on spending/jobs each quarter, s = effect on prices each quarter (about -1.5 to 1.5). pk = picture name. The game uses stories from the 3 months before the day it's played.",
+ "pictures": [
+  "oil",
+  "oildown",
+  "bank",
+  "ai",
+  "chip",
+  "shop",
+  "house",
+  "tariff",
+  "port",
+  "globe",
+  "gears",
+  "stocks",
+  "slide",
+  "gdp",
+  "mood",
+  "jobs",
+  "wage",
+  "quiet"
+ ],
+ "updated": "2026-12",
+ "stories": [
+  {
+   "m": "2026-10",
+   "h": "AI chip shortage raises tech prices",
+   "p": "Data centers are buying up computer chips, so phones, laptops and cloud services cost more.",
+   "d": [
+    0.2,
+    0.1
+   ],
+   "s": [
+    0.35,
+    0.3,
+    0.15
+   ],
+   "pk": "chip"
+  },
+  {
+   "m": "2026-10",
+   "h": "Overseas fuel exports halted; gas prices climb",
+   "p": "A big exporter is keeping its gasoline and diesel at home. Gas and shipping cost more here.",
+   "d": [
+    -0.2,
+    -0.1
+   ],
+   "s": [
+    0.6,
+    0.35
+   ],
+   "pk": "oil"
+  },
+  {
+   "m": "2026-10",
+   "h": "AI stocks tumble as borrowing gets costly",
+   "p": "Building data centers takes lots of borrowed money. Investors are worried, and tech companies slow their hiring.",
+   "d": [
+    -0.5,
+    -0.4,
+    -0.1
+   ],
+   "pk": "slide"
+  },
+  {
+   "m": "2026-10",
+   "h": "Economy grows faster than expected",
+   "p": "The economy grew at a 3.4% yearly pace. Businesses are busy, but a hot economy can push prices up.",
+   "d": [
+    0.6,
+    0.4
+   ],
+   "s": [
+    0.1,
+    0.2,
+    0.1
+   ],
+   "pk": "gdp"
+  },
+  {
+   "m": "2026-11",
+   "h": "Mortgage rates top 7% and home permits drop",
+   "p": "Fewer people can afford a home loan. Builders are pulling back.",
+   "d": [
+    -0.5,
+    -0.5,
+    -0.2
+   ],
+   "pk": "house"
+  },
+  {
+   "m": "2026-11",
+   "h": "Holiday shoppers hunt for bargains",
+   "p": "People are still shopping, but they pick cheaper items and spend less per trip.",
+   "d": [
+    -0.3,
+    -0.2
+   ],
+   "s": [
+    -0.15,
+    -0.1
+   ],
+   "pk": "shop"
+  },
+  {
+   "m": "2026-11",
+   "h": "Consumer confidence jumps",
+   "p": "People feel the best about the economy in almost two years and plan to spend more.",
+   "d": [
+    0.5,
+    0.4,
+    0.1
+   ],
+   "s": [
+    0.0,
+    0.1
+   ],
+   "pk": "mood"
+  },
+  {
+   "m": "2026-12",
+   "h": "Surprise: the economy lost jobs last month",
+   "p": "Employers cut 6,000 jobs when experts expected gains. Hiring is stalling.",
+   "d": [
+    -0.6,
+    -0.4,
+    -0.2
+   ],
+   "pk": "jobs"
+  },
+  {
+   "m": "2026-12",
+   "h": "Paychecks fall behind prices",
+   "p": "Prices are rising faster than wages, so families can buy less and spend more carefully.",
+   "d": [
+    -0.4,
+    -0.3
+   ],
+   "s": [
+    0.0,
+    -0.1
+   ],
+   "pk": "wage"
+  },
+  {
+   "m": "2026-12",
+   "h": "Oil slips below $90 as world demand cools",
+   "p": "Countries are buying less fuel. Cheaper oil brings gas prices down a little.",
+   "d": [
+    0.1
+   ],
+   "s": [
+    -0.4,
+    -0.3,
+    -0.1
+   ],
+   "pk": "oildown"
+  },
+  {
+   "m": "2026-12",
+   "h": "War damage cuts overseas oil output",
+   "p": "Fighting has knocked out about a quarter of one country's oil production, keeping fuel expensive.",
+   "d": [
+    -0.25,
+    -0.2
+   ],
+   "s": [
+    0.7,
+    0.45,
+    0.2
+   ],
+   "pk": "oil"
+  }
+ ]
+}
