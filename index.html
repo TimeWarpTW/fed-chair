@@ -297,54 +297,54 @@ td.n,th.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
 {
 const NATU=4.2,TERM=16,MAXMOVE=1;
 const EVENTS=[
- {h:"Oil prices jump after a pipeline breaks",p:"Gas costs more, so prices rise. People may spend a bit less.",s:[0.9,0.6,0.25],d:[-0.3,-0.2]},
- {h:"A big regional bank fails",p:"Banks get nervous and lend less. Businesses cut back.",d:[-1.3,-0.9,-0.3]},
- {h:"Companies race to invest in AI",p:"Business spending is booming. More jobs now, maybe lower costs later.",d:[0.6,0.8,0.6,0.3],s:[0,-0.15,-0.2,-0.2]},
- {h:"Tax rebates spark a shopping spree",p:"Stores are busy. More demand can push prices up.",d:[0.9,0.6,0.2],s:[0.15,0.2]},
- {h:"Home building drops to a 10-year low",p:"High mortgage rates are slowing construction. Jobs are at risk.",d:[-0.6,-0.7,-0.4]},
- {h:"New tariffs raise prices on imports",p:"Imported goods cost more and some factories slow down.",s:[0.5,0.45,0.2],d:[-0.3,-0.3]},
- {h:"Port strike slows deliveries",p:"Shelves are thinning. Prices for goods are climbing.",s:[0.6,0.35],d:[-0.25]},
- {h:"Recession overseas hurts exports",p:"Other countries are buying less from us. Factories expect a weak year.",d:[-0.5,-0.7,-0.4]},
- {h:"Workers get more productive",p:"New tools help people make more, which holds down costs.",s:[-0.4,-0.4,-0.3],d:[0.2,0.2]},
- {h:"Stock market hits record highs",p:"People feel richer and spend more.",d:[0.5,0.5,0.3],s:[0,0.1,0.1]},
- {h:"AI chip shortage raises tech prices",p:"Data centers are buying up computer chips, so phones, laptops and cloud services cost more.",s:[0.35,0.3,0.15],d:[0.2,0.1],pk:"chip",m:"2026-10"},
- {h:"Overseas fuel exports halted; gas prices climb",p:"A big exporter is keeping its gasoline and diesel at home. Gas and shipping cost more here.",s:[0.6,0.35],d:[-0.2,-0.1],pk:"oil",m:"2026-10"},
- {h:"AI stocks tumble as borrowing gets costly",p:"Building data centers takes lots of borrowed money. Investors are worried, and tech companies slow their hiring.",d:[-0.5,-0.4,-0.1],pk:"slide",m:"2026-10"},
- {h:"Economy grows faster than expected",p:"The economy grew at a 3.4% yearly pace. Businesses are busy, but a hot economy can push prices up.",d:[0.6,0.4],s:[0.1,0.2,0.1],pk:"gdp",m:"2026-10"},
- {h:"Mortgage rates top 7% and home permits drop",p:"Fewer people can afford a home loan. Builders are pulling back.",d:[-0.5,-0.5,-0.2],pk:"house",m:"2026-11"},
- {h:"Holiday shoppers hunt for bargains",p:"People are still shopping, but they pick cheaper items and spend less per trip.",d:[-0.3,-0.2],s:[-0.15,-0.1],pk:"shop",m:"2026-11"},
- {h:"Consumer confidence jumps",p:"People feel the best about the economy in almost two years and plan to spend more.",d:[0.5,0.4,0.1],s:[0,0.1],pk:"mood",m:"2026-11"},
- {h:"Surprise: the economy lost jobs last month",p:"Employers cut 6,000 jobs when experts expected gains. Hiring is stalling.",d:[-0.6,-0.4,-0.2],pk:"jobs",m:"2026-12"},
- {h:"Paychecks fall behind prices",p:"Prices are rising faster than wages, so families can buy less and spend more carefully.",d:[-0.4,-0.3],s:[0,-0.1],pk:"wage",m:"2026-12"},
- {h:"Oil slips below $90 as world demand cools",p:"Countries are buying less fuel. Cheaper oil brings gas prices down a little.",s:[-0.4,-0.3,-0.1],d:[0.1],pk:"oildown",m:"2026-12"},
- {h:"War damage cuts overseas oil output",p:"Fighting has knocked out about a quarter of one country's oil production, keeping fuel expensive.",s:[0.7,0.45,0.2],d:[-0.25,-0.2],pk:"oil",m:"2026-12"}
+{h:"Oil prices jump after a pipeline breaks",p:"Gas costs more, so prices rise. People may spend a bit less.",s:[0.9,0.6,0.25],d:[-0.3,-0.2]},
+{h:"A big regional bank fails",p:"Banks get nervous and lend less. Businesses cut back.",d:[-1.3,-0.9,-0.3]},
+{h:"Companies race to invest in AI",p:"Business spending is booming. More jobs now, maybe lower costs later.",d:[0.6,0.8,0.6,0.3],s:[0,-0.15,-0.2,-0.2]},
+{h:"Tax rebates spark a shopping spree",p:"Stores are busy. More demand can push prices up.",d:[0.9,0.6,0.2],s:[0.15,0.2]},
+{h:"Home building drops to a 10-year low",p:"High mortgage rates are slowing construction. Jobs are at risk.",d:[-0.6,-0.7,-0.4]},
+{h:"New tariffs raise prices on imports",p:"Imported goods cost more and some factories slow down.",s:[0.5,0.45,0.2],d:[-0.3,-0.3]},
+{h:"Port strike slows deliveries",p:"Shelves are thinning. Prices for goods are climbing.",s:[0.6,0.35],d:[-0.25]},
+{h:"Recession overseas hurts exports",p:"Other countries are buying less from us. Factories expect a weak year.",d:[-0.5,-0.7,-0.4]},
+{h:"Workers get more productive",p:"New tools help people make more, which holds down costs.",s:[-0.4,-0.4,-0.3],d:[0.2,0.2]},
+{h:"Stock market hits record highs",p:"People feel richer and spend more.",d:[0.5,0.5,0.3],s:[0,0.1,0.1]},
+{h:"AI chip shortage raises tech prices",p:"Data centers are buying up computer chips, so phones, laptops and cloud services cost more.",s:[0.35,0.3,0.15],d:[0.2,0.1],pk:"chip",m:"2026-10"},
+{h:"Overseas fuel exports halted; gas prices climb",p:"A big exporter is keeping its gasoline and diesel at home. Gas and shipping cost more here.",s:[0.6,0.35],d:[-0.2,-0.1],pk:"oil",m:"2026-10"},
+{h:"AI stocks tumble as borrowing gets costly",p:"Building data centers takes lots of borrowed money. Investors are worried, and tech companies slow their hiring.",d:[-0.5,-0.4,-0.1],pk:"slide",m:"2026-10"},
+{h:"Economy grows faster than expected",p:"The economy grew at a 3.4% yearly pace. Businesses are busy, but a hot economy can push prices up.",d:[0.6,0.4],s:[0.1,0.2,0.1],pk:"gdp",m:"2026-10"},
+{h:"Mortgage rates top 7% and home permits drop",p:"Fewer people can afford a home loan. Builders are pulling back.",d:[-0.5,-0.5,-0.2],pk:"house",m:"2026-11"},
+{h:"Holiday shoppers hunt for bargains",p:"People are still shopping, but they pick cheaper items and spend less per trip.",d:[-0.3,-0.2],s:[-0.15,-0.1],pk:"shop",m:"2026-11"},
+{h:"Consumer confidence jumps",p:"People feel the best about the economy in almost two years and plan to spend more.",d:[0.5,0.4,0.1],s:[0,0.1],pk:"mood",m:"2026-11"},
+{h:"Surprise: the economy lost jobs last month",p:"Employers cut 6,000 jobs when experts expected gains. Hiring is stalling.",d:[-0.6,-0.4,-0.2],pk:"jobs",m:"2026-12"},
+{h:"Paychecks fall behind prices",p:"Prices are rising faster than wages, so families can buy less and spend more carefully.",d:[-0.4,-0.3],s:[0,-0.1],pk:"wage",m:"2026-12"},
+{h:"Oil slips below $90 as world demand cools",p:"Countries are buying less fuel. Cheaper oil brings gas prices down a little.",s:[-0.4,-0.3,-0.1],d:[0.1],pk:"oildown",m:"2026-12"},
+{h:"War damage cuts overseas oil output",p:"Fighting has knocked out about a quarter of one country's oil production, keeping fuel expensive.",s:[0.7,0.45,0.2],d:[-0.25,-0.2],pk:"oil",m:"2026-12"}
 ];
 const sc=(bg,inner)=>`<svg viewBox="0 0 320 150" preserveAspectRatio="xMidYMid meet" aria-hidden="true"><rect x="-600" width="1520" height="150" fill="${bg}"/>${inner}</svg>`;
 const T=(x,y,s,c,t,w)=>`<text x="${x}" y="${y}" text-anchor="middle" font-family="Lexend,sans-serif" font-size="${s}" font-weight="${w||800}" fill="${c}">${t}</text>`;
 const person=(x,c)=>`<circle cx="${x}" cy="104" r="7" fill="#f1c27d"/><rect x="${x-8}" y="112" width="16" height="24" rx="6" fill="${c}"/>`;
 const PICS={
- oil:sc("#ffe3c2",`<circle cx="276" cy="32" r="18" fill="#ffb43f"/><rect x="-600" y="118" width="1520" height="32" fill="#c98b4f"/><rect x="62" y="104" width="104" height="14" fill="#3a3a48"/><path d="M92 104 L114 52 L136 104" fill="none" stroke="#3a3a48" stroke-width="8"/><g class="bob"><rect x="46" y="44" width="124" height="12" rx="4" fill="#dc2f45"/><path d="M164 36 q26 14 0 40 z" fill="#dc2f45"/><circle cx="114" cy="50" r="6" fill="#14213d"/></g><path d="M186 78 q6 12 0 16 q-6-4 0-16z" fill="#14213d"/><g transform="translate(206 62) rotate(8)"><rect width="84" height="42" rx="6" fill="#fff" stroke="#14213d" stroke-width="3"/>${T(42,29,22,"#dc2f45","$120")}</g>`),
- bank:sc("#dfe9ff",`<rect x="-600" y="132" width="1520" height="18" fill="#9fb1c9"/><path d="M60 58 L140 20 L220 58 Z" fill="#e3ddd0" stroke="#14213d" stroke-width="3"/><rect x="70" y="58" width="140" height="66" fill="#f4f1ea" stroke="#14213d" stroke-width="3"/>${[82,108,134,160,186].map(x=>`<rect x="${x}" y="64" width="12" height="56" fill="#fff" stroke="#14213d" stroke-width="2"/>`).join("")}<rect x="60" y="122" width="160" height="10" fill="#cfc7b6"/>${T(140,52,12,"#14213d","BANK")}<path d="M150 24 l-8 16 l10 10 l-12 22 l8 14" stroke="#dc2f45" stroke-width="4" fill="none" stroke-linecap="round"/>${[236,258,280,302].map((x,i)=>person(x,["#1756c9","#e8790c","#16935b","#dc2f45"][i])).join("")}`),
- ai:sc("#14213d",`${[30,100,170].map(x=>`<rect x="${x}" y="26" width="58" height="108" rx="4" fill="#2c3e66"/>`+[0,1,2,3,4,5].map(r=>`<rect x="${x+6}" y="${34+r*16}" width="46" height="10" rx="2" fill="#1e2c4c"/><circle class="blink" style="animation-delay:${(r*0.3+x/100)%1.6}s" cx="${x+44}" cy="${39+r*16}" r="3" fill="${r%2?"#3fcf95":"#7aa7ff"}"/>`).join("")).join("")}<g transform="translate(244 46)">${[10,24,38,52].map(p=>`<path d="M${p} -10 v10 M${p} 62 v10 M-10 ${p} h10 M62 ${p} h10" stroke="#ffd23f" stroke-width="4"/>`).join("")}<rect width="62" height="62" rx="8" fill="#1756c9" stroke="#ffd23f" stroke-width="3"/>${T(31,40,22,"#fff","AI")}</g>`),
- shop:sc("#ffe9f0",`<rect x="-600" y="128" width="1520" height="22" fill="#f7c6d6"/>${[[40,62,"#dc2f45"],[100,46,"#1756c9"],[158,70,"#ffd23f"],[214,54,"#16935b"],[262,64,"#e8790c"]].map(([x,h,c])=>`<path d="M${x+12} ${128-h} v-12 a12 12 0 0 1 24 0 v12" fill="none" stroke="#14213d" stroke-width="3"/><rect x="${x}" y="${128-h}" width="48" height="${h}" rx="4" fill="${c}"/>`).join("")}${T(160,30,18,"#dc2f45","SALE!")}`),
- house:sc("#dfeefe",`<rect x="-600" y="120" width="1520" height="30" fill="#9ccf8f"/><path d="M70 120 V74 L120 40 L170 74 V120" fill="none" stroke="#56617a" stroke-width="4" stroke-dasharray="10 7"/><rect x="104" y="92" width="30" height="28" fill="none" stroke="#56617a" stroke-width="3" stroke-dasharray="6 5"/><path d="M236 120 V18 M200 22 H306 M286 22 V54" stroke="#ffb400" stroke-width="6" fill="none"/><rect x="276" y="54" width="20" height="14" fill="#56617a"/><path d="M30 40 v52 m-14 -16 l14 18 l14 -18" stroke="#dc2f45" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`),
- tariff:sc("#e6f3ff",`<rect x="-600" y="112" width="1520" height="38" fill="#1d6fb8"/><path d="M40 98 H250 L232 124 H58 Z" fill="#14213d"/>${[[60,"#dc2f45"],[100,"#ffd23f"],[140,"#16935b"],[180,"#e8790c"],[80,"#1756c9",1],[120,"#dc2f45",1],[160,"#7aa7ff",1]].map(([x,c,up])=>`<rect x="${x}" y="${up?58:78}" width="38" height="20" fill="${c}" stroke="#14213d" stroke-width="2"/>`).join("")}<g transform="translate(232 24) rotate(12)"><path d="M0 0 H62 L76 18 L62 36 H0 Z" fill="#fff" stroke="#14213d" stroke-width="3"/>${T(32,25,18,"#dc2f45","+25%")}</g>`),
- port:sc("#ffeedd",`<rect x="-600" y="112" width="1520" height="38" fill="#1d6fb8"/><path d="M30 18 H130 M50 18 V112 M110 18 V112 M120 18 V40" stroke="#e8790c" stroke-width="6" fill="none"/><path d="M150 96 H300 L286 120 H164 Z" fill="#14213d"/>${[[166,"#16935b"],[204,"#ffd23f"],[242,"#dc2f45"],[185,"#1756c9",1],[223,"#e8790c",1]].map(([x,c,up])=>`<rect x="${x}" y="${up?56:76}" width="36" height="20" fill="${c}" stroke="#14213d" stroke-width="2"/>`).join("")}<g transform="translate(64 58)"><rect x="-2" y="20" width="4" height="40" fill="#8a5a00"/><rect x="-30" y="0" width="60" height="26" fill="#fff" stroke="#14213d" stroke-width="3"/>${T(0,18,12,"#dc2f45","STRIKE")}</g>`),
- globe:sc("#e8f0ff",`<circle cx="130" cy="78" r="56" fill="#4aa3df"/><path d="M96 46 q20 -12 34 4 q-4 18 -24 18 q-16 6 -10 -22z M140 82 q24 -8 30 14 q-8 22 -26 16 q-14 -10 -4 -30z M88 92 q14 0 16 16 q-10 10 -20 -2z" fill="#6cc070"/><path d="M252 30 v70 m-20 -24 l20 26 l20 -26" stroke="#dc2f45" stroke-width="9" fill="none" stroke-linecap="round" stroke-linejoin="round"/>${T(252,132,14,"#14213d","EXPORTS",700)}`),
- gears:sc("#effbf3",`<g class="spin" style="transform-origin:110px 82px"><circle cx="110" cy="82" r="38" fill="none" stroke="#16935b" stroke-width="16" stroke-dasharray="12 9"/><circle cx="110" cy="82" r="30" fill="#16935b"/><circle cx="110" cy="82" r="10" fill="#effbf3"/></g><g class="spin rev" style="transform-origin:170px 46px"><circle cx="170" cy="46" r="22" fill="none" stroke="#1756c9" stroke-width="12" stroke-dasharray="8 7"/><circle cx="170" cy="46" r="16" fill="#1756c9"/><circle cx="170" cy="46" r="6" fill="#effbf3"/></g><path d="M262 120 v-80 m-20 24 l20 -26 l20 26" stroke="#16935b" stroke-width="9" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`),
- stocks:sc("#0e2a47",`${[40,70,100,130].map(y=>`<line x1="20" x2="300" y1="${y}" y2="${y}" stroke="#ffffff22"/>`).join("")}${[30,60,90,120,150,180,210,240,270].map((x,i)=>`<rect x="${x}" y="${120-[10,18,14,26,30,28,44,52,64][i]}" width="16" height="${[10,18,14,26,30,28,44,52,64][i]}" fill="#3fcf95" opacity=".35"/>`).join("")}<path d="M24 112 L70 98 L110 104 L150 80 L190 84 L230 56 L278 28" stroke="#3fcf95" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M262 24 L282 26 L278 46" stroke="#3fcf95" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`),
- quiet:sc("#f2f5fb",`<rect x="-600" y="118" width="1520" height="32" fill="#c9b8a0"/><g transform="rotate(-4 130 76)"><rect x="60" y="26" width="150" height="96" fill="#fff" stroke="#14213d" stroke-width="3"/>${T(135,48,15,"#14213d","DAILY NEWS")}${[60,70,80,90,100,110].map(y=>`<line x1="72" x2="${y%20?198:140}" y1="${y}" y2="${y}" stroke="#a3adc2" stroke-width="4"/>`).join("")}</g><path d="M232 82 h52 l-6 38 h-40 z" fill="#fff" stroke="#14213d" stroke-width="3"/><path d="M284 90 q16 2 0 20" fill="none" stroke="#14213d" stroke-width="3"/><path class="steam" d="M248 72 q-6-10 0-18 q6-8 0-16 M266 72 q-6-10 0-18 q6-8 0-16" fill="none" stroke="#a3adc2" stroke-width="3"/>`)
+oil:sc("#ffe3c2",`<circle cx="276" cy="32" r="18" fill="#ffb43f"/><rect x="-600" y="118" width="1520" height="32" fill="#c98b4f"/><rect x="62" y="104" width="104" height="14" fill="#3a3a48"/><path d="M92 104 L114 52 L136 104" fill="none" stroke="#3a3a48" stroke-width="8"/><g class="bob"><rect x="46" y="44" width="124" height="12" rx="4" fill="#dc2f45"/><path d="M164 36 q26 14 0 40 z" fill="#dc2f45"/><circle cx="114" cy="50" r="6" fill="#14213d"/></g><path d="M186 78 q6 12 0 16 q-6-4 0-16z" fill="#14213d"/><g transform="translate(206 62) rotate(8)"><rect width="84" height="42" rx="6" fill="#fff" stroke="#14213d" stroke-width="3"/>${T(42,29,22,"#dc2f45","$120")}</g>`),
+bank:sc("#dfe9ff",`<rect x="-600" y="132" width="1520" height="18" fill="#9fb1c9"/><path d="M60 58 L140 20 L220 58 Z" fill="#e3ddd0" stroke="#14213d" stroke-width="3"/><rect x="70" y="58" width="140" height="66" fill="#f4f1ea" stroke="#14213d" stroke-width="3"/>${[82,108,134,160,186].map(x=>`<rect x="${x}" y="64" width="12" height="56" fill="#fff" stroke="#14213d" stroke-width="2"/>`).join("")}<rect x="60" y="122" width="160" height="10" fill="#cfc7b6"/>${T(140,52,12,"#14213d","BANK")}<path d="M150 24 l-8 16 l10 10 l-12 22 l8 14" stroke="#dc2f45" stroke-width="4" fill="none" stroke-linecap="round"/>${[236,258,280,302].map((x,i)=>person(x,["#1756c9","#e8790c","#16935b","#dc2f45"][i])).join("")}`),
+ai:sc("#14213d",`${[30,100,170].map(x=>`<rect x="${x}" y="26" width="58" height="108" rx="4" fill="#2c3e66"/>`+[0,1,2,3,4,5].map(r=>`<rect x="${x+6}" y="${34+r*16}" width="46" height="10" rx="2" fill="#1e2c4c"/><circle class="blink" style="animation-delay:${(r*0.3+x/100)%1.6}s" cx="${x+44}" cy="${39+r*16}" r="3" fill="${r%2?"#3fcf95":"#7aa7ff"}"/>`).join("")).join("")}<g transform="translate(244 46)">${[10,24,38,52].map(p=>`<path d="M${p} -10 v10 M${p} 62 v10 M-10 ${p} h10 M62 ${p} h10" stroke="#ffd23f" stroke-width="4"/>`).join("")}<rect width="62" height="62" rx="8" fill="#1756c9" stroke="#ffd23f" stroke-width="3"/>${T(31,40,22,"#fff","AI")}</g>`),
+shop:sc("#ffe9f0",`<rect x="-600" y="128" width="1520" height="22" fill="#f7c6d6"/>${[[40,62,"#dc2f45"],[100,46,"#1756c9"],[158,70,"#ffd23f"],[214,54,"#16935b"],[262,64,"#e8790c"]].map(([x,h,c])=>`<path d="M${x+12} ${128-h} v-12 a12 12 0 0 1 24 0 v12" fill="none" stroke="#14213d" stroke-width="3"/><rect x="${x}" y="${128-h}" width="48" height="${h}" rx="4" fill="${c}"/>`).join("")}${T(160,30,18,"#dc2f45","SALE!")}`),
+house:sc("#dfeefe",`<rect x="-600" y="120" width="1520" height="30" fill="#9ccf8f"/><path d="M70 120 V74 L120 40 L170 74 V120" fill="none" stroke="#56617a" stroke-width="4" stroke-dasharray="10 7"/><rect x="104" y="92" width="30" height="28" fill="none" stroke="#56617a" stroke-width="3" stroke-dasharray="6 5"/><path d="M236 120 V18 M200 22 H306 M286 22 V54" stroke="#ffb400" stroke-width="6" fill="none"/><rect x="276" y="54" width="20" height="14" fill="#56617a"/><path d="M30 40 v52 m-14 -16 l14 18 l14 -18" stroke="#dc2f45" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`),
+tariff:sc("#e6f3ff",`<rect x="-600" y="112" width="1520" height="38" fill="#1d6fb8"/><path d="M40 98 H250 L232 124 H58 Z" fill="#14213d"/>${[[60,"#dc2f45"],[100,"#ffd23f"],[140,"#16935b"],[180,"#e8790c"],[80,"#1756c9",1],[120,"#dc2f45",1],[160,"#7aa7ff",1]].map(([x,c,up])=>`<rect x="${x}" y="${up?58:78}" width="38" height="20" fill="${c}" stroke="#14213d" stroke-width="2"/>`).join("")}<g transform="translate(232 24) rotate(12)"><path d="M0 0 H62 L76 18 L62 36 H0 Z" fill="#fff" stroke="#14213d" stroke-width="3"/>${T(32,25,18,"#dc2f45","+25%")}</g>`),
+port:sc("#ffeedd",`<rect x="-600" y="112" width="1520" height="38" fill="#1d6fb8"/><path d="M30 18 H130 M50 18 V112 M110 18 V112 M120 18 V40" stroke="#e8790c" stroke-width="6" fill="none"/><path d="M150 96 H300 L286 120 H164 Z" fill="#14213d"/>${[[166,"#16935b"],[204,"#ffd23f"],[242,"#dc2f45"],[185,"#1756c9",1],[223,"#e8790c",1]].map(([x,c,up])=>`<rect x="${x}" y="${up?56:76}" width="36" height="20" fill="${c}" stroke="#14213d" stroke-width="2"/>`).join("")}<g transform="translate(64 58)"><rect x="-2" y="20" width="4" height="40" fill="#8a5a00"/><rect x="-30" y="0" width="60" height="26" fill="#fff" stroke="#14213d" stroke-width="3"/>${T(0,18,12,"#dc2f45","STRIKE")}</g>`),
+globe:sc("#e8f0ff",`<circle cx="130" cy="78" r="56" fill="#4aa3df"/><path d="M96 46 q20 -12 34 4 q-4 18 -24 18 q-16 6 -10 -22z M140 82 q24 -8 30 14 q-8 22 -26 16 q-14 -10 -4 -30z M88 92 q14 0 16 16 q-10 10 -20 -2z" fill="#6cc070"/><path d="M252 30 v70 m-20 -24 l20 26 l20 -26" stroke="#dc2f45" stroke-width="9" fill="none" stroke-linecap="round" stroke-linejoin="round"/>${T(252,132,14,"#14213d","EXPORTS",700)}`),
+gears:sc("#effbf3",`<g class="spin" style="transform-origin:110px 82px"><circle cx="110" cy="82" r="38" fill="none" stroke="#16935b" stroke-width="16" stroke-dasharray="12 9"/><circle cx="110" cy="82" r="30" fill="#16935b"/><circle cx="110" cy="82" r="10" fill="#effbf3"/></g><g class="spin rev" style="transform-origin:170px 46px"><circle cx="170" cy="46" r="22" fill="none" stroke="#1756c9" stroke-width="12" stroke-dasharray="8 7"/><circle cx="170" cy="46" r="16" fill="#1756c9"/><circle cx="170" cy="46" r="6" fill="#effbf3"/></g><path d="M262 120 v-80 m-20 24 l20 -26 l20 26" stroke="#16935b" stroke-width="9" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`),
+stocks:sc("#0e2a47",`${[40,70,100,130].map(y=>`<line x1="20" x2="300" y1="${y}" y2="${y}" stroke="#ffffff22"/>`).join("")}${[30,60,90,120,150,180,210,240,270].map((x,i)=>`<rect x="${x}" y="${120-[10,18,14,26,30,28,44,52,64][i]}" width="16" height="${[10,18,14,26,30,28,44,52,64][i]}" fill="#3fcf95" opacity=".35"/>`).join("")}<path d="M24 112 L70 98 L110 104 L150 80 L190 84 L230 56 L278 28" stroke="#3fcf95" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M262 24 L282 26 L278 46" stroke="#3fcf95" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`),
+quiet:sc("#f2f5fb",`<rect x="-600" y="118" width="1520" height="32" fill="#c9b8a0"/><g transform="rotate(-4 130 76)"><rect x="60" y="26" width="150" height="96" fill="#fff" stroke="#14213d" stroke-width="3"/>${T(135,48,15,"#14213d","DAILY NEWS")}${[60,70,80,90,100,110].map(y=>`<line x1="72" x2="${y%20?198:140}" y1="${y}" y2="${y}" stroke="#a3adc2" stroke-width="4"/>`).join("")}</g><path d="M232 82 h52 l-6 38 h-40 z" fill="#fff" stroke="#14213d" stroke-width="3"/><path d="M284 90 q16 2 0 20" fill="none" stroke="#14213d" stroke-width="3"/><path class="steam" d="M248 72 q-6-10 0-18 q6-8 0-16 M266 72 q-6-10 0-18 q6-8 0-16" fill="none" stroke="#a3adc2" stroke-width="3"/>`)
 };
 const LEVELS={
- easy:{name:"Easy",note:"Calmer news, smaller surprises",tools:0,n:3,sc:0.6,nz:0.5,em:0,piMax:8,uMax:9.5,gr:0.7},
- medium:{name:"Medium",note:"Normal news and surprises",tools:1,n:5,sc:1,nz:1,em:0,piMax:7,uMax:8.5,gr:1},
- hard:{name:"Hard",note:"Bigger shocks and a national emergency",tools:1,n:5,sc:1.15,nz:1.3,em:1,piMax:6.5,uMax:8,gr:1}};
+easy:{name:"Easy",note:"Calmer news, smaller surprises",tools:0,n:3,sc:0.6,nz:0.5,em:0,piMax:8,uMax:9.5,gr:0.7},
+medium:{name:"Medium",note:"Normal news and surprises",tools:1,n:5,sc:1,nz:1,em:0,piMax:7,uMax:8.5,gr:1},
+hard:{name:"Hard",note:"Bigger shocks and a national emergency",tools:1,n:5,sc:1.15,nz:1.3,em:1,piMax:6.5,uMax:8,gr:1}};
 const EMERG=[
- {h:"Pandemic forces businesses to close",p:"Stores, restaurants and offices are shutting their doors. Millions of jobs are at risk now, and supply shortages could push prices up later.",d:[-2.2,-1,0.6,0.8],s:[-0.3,0.2,0.7,0.6],em:1},
- {h:"Category 5 hurricane slams the Gulf Coast",p:"Refineries and ports are shut. Fuel prices are spiking and local jobs are lost, but rebuilding will bring a burst of spending later.",d:[-1,0.4,0.8,0.4],s:[0.5,0.3],em:1},
- {h:"Cyberattack knocks out banks and the power grid",p:"Payments are frozen in several states. People and businesses have stopped spending until systems come back.",d:[-1.4,-0.7,-0.2],s:[0.2,0.1],em:1},
- {h:"War overseas sends oil and food prices soaring",p:"Shipping lanes are closed. Gas and grocery prices are jumping, and shoppers are cutting back.",d:[-0.4,-0.5,-0.2],s:[1.2,0.9,0.5,0.2],em:1},
- {h:"Financial panic: stocks crash 30% in a week",p:"Banks have stopped lending and companies are freezing hiring. Staff warn of a deep recession.",d:[-1.8,-1.3,-0.6],s:[-0.2,-0.2],em:1}];
+{h:"Pandemic forces businesses to close",p:"Stores, restaurants and offices are shutting their doors. Millions of jobs are at risk now, and supply shortages could push prices up later.",d:[-2.2,-1,0.6,0.8],s:[-0.3,0.2,0.7,0.6],em:1},
+{h:"Category 5 hurricane slams the Gulf Coast",p:"Refineries and ports are shut. Fuel prices are spiking and local jobs are lost, but rebuilding will bring a burst of spending later.",d:[-1,0.4,0.8,0.4],s:[0.5,0.3],em:1},
+{h:"Cyberattack knocks out banks and the power grid",p:"Payments are frozen in several states. People and businesses have stopped spending until systems come back.",d:[-1.4,-0.7,-0.2],s:[0.2,0.1],em:1},
+{h:"War overseas sends oil and food prices soaring",p:"Shipping lanes are closed. Gas and grocery prices are jumping, and shoppers are cutting back.",d:[-0.4,-0.5,-0.2],s:[1.2,0.9,0.5,0.2],em:1},
+{h:"Financial panic: stocks crash 30% in a week",p:"Banks have stopped lending and companies are freezing hiring. Staff warn of a deep recession.",d:[-1.8,-1.3,-0.6],s:[-0.2,-0.2],em:1}];
 const ALL=EVENTS.concat(EMERG);
 PICS.virus=sc("#e9f7f4",`<rect x="-600" y="124" width="1520" height="26" fill="#bfe3da"/><g class="spin" style="transform-origin:110px 72px;animation-duration:14s">${Array.from({length:10},(_,i)=>{const a=i*36*Math.PI/180;return`<line x1="${110+Math.cos(a)*36}" y1="${72+Math.sin(a)*36}" x2="${110+Math.cos(a)*52}" y2="${72+Math.sin(a)*52}" stroke="#c4122f" stroke-width="5"/><circle cx="${110+Math.cos(a)*54}" cy="${72+Math.sin(a)*54}" r="6" fill="#c4122f"/>`}).join("")}<circle cx="110" cy="72" r="38" fill="#dc2f45"/><circle cx="98" cy="62" r="7" fill="#ff8a98"/><circle cx="122" cy="84" r="5" fill="#ff8a98"/></g><path d="M206 70 q40 -14 80 0 v26 q-40 22 -80 0z" fill="#fff" stroke="#1756c9" stroke-width="3"/><path d="M206 74 l-14 -10 M286 74 l14 -10 M206 92 l-14 8 M286 92 l14 8" stroke="#1756c9" stroke-width="3"/><path d="M216 80 h60 M216 88 h60" stroke="#a3c0f0" stroke-width="2"/>${T(246,132,14,"#14213d","CLOSED",700)}`);
 PICS.storm=sc("#4b5873",`<rect x="-600" y="120" width="1520" height="30" fill="#2c3e66"/>${Array.from({length:14},(_,i)=>`<line x1="${i*26-10}" y1="0" x2="${i*26-30}" y2="120" stroke="#a3b6d6" stroke-width="2" opacity=".6"/>`).join("")}<g class="spin" style="transform-origin:110px 62px;animation-duration:3s"><path d="M110 62 m-40 0 a40 40 0 0 1 40 -40 M110 62 m40 0 a40 40 0 0 1 -40 40 M110 62 m0 -24 a24 24 0 0 1 24 24 M110 62 m0 24 a24 24 0 0 1 -24 -24" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round"/></g><path d="M246 124 q4 -40 -14 -72" stroke="#8a5a1a" stroke-width="8" fill="none" stroke-linecap="round"/><path d="M232 52 q-30 -8 -44 10 M232 52 q-20 -22 -46 -20 M232 52 q-4 -26 -24 -36" stroke="#16935b" stroke-width="7" fill="none" stroke-linecap="round"/>`);
@@ -369,22 +369,22 @@ let lvl="medium";try{const v=localStorage.getItem("fedLevel");if(LEVELS[v])lvl=v
 let tset="all";try{const v=localStorage.getItem("fedTools");if(v==="rate"||v==="all")tset=v}catch(e){}
 const LV=()=>LEVELS[S&&S.lvl||"medium"];
 function decPic(m,bm,drr){
-  bm=bm||0;drr=drr||0;
-  const net=m!==0?m:-0.0035*bm+0.12*drr;
-  const word=m>0?"RATE HIKE":m<0?"RATE CUT":bm>0?"BUYING BONDS":bm<0?"SELLING BONDS":drr>0?"RESERVES UP":drr<0?"RESERVES DOWN":"NO CHANGE";
-  m=net;
-  const c=m>0?"#dc2f45":m<0?"#e8790c":"#1756c9",bg=m>0?"#ffe0e4":m<0?"#fff1cc":"#e6f0ff";
-  const arrow=m>0?`<path d="M250 112 v-70 m-22 26 l22 -28 l22 28" stroke="${c}" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`:m<0?`<path d="M250 36 v70 m-22 -26 l22 28 l22 -28" stroke="${c}" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`:`<path d="M226 66 h48 M226 86 h48" stroke="${c}" stroke-width="10" stroke-linecap="round"/>`;
-  return sc(bg,`<ellipse cx="96" cy="136" rx="62" ry="6" fill="#00000022"/><rect x="46" y="116" width="100" height="18" rx="6" fill="#6b3f0c"/><rect x="46" y="116" width="100" height="5" rx="2" fill="#a06a1a"/><g class="swing"><path d="M98 100 L170 40" stroke="#a06a1a" stroke-width="9" stroke-linecap="round"/><rect x="62" y="90" width="64" height="26" rx="8" fill="#6b3f0c"/><rect x="62" y="90" width="64" height="7" rx="3" fill="#8a5a1a"/><rect x="74" y="90" width="6" height="26" fill="#ffd23f"/><rect x="108" y="90" width="6" height="26" fill="#ffd23f"/></g>${arrow}${T(160,30,20,c,word)}`);
+bm=bm||0;drr=drr||0;
+const net=m!==0?m:-0.0035*bm+0.12*drr;
+const word=m>0?"RATE HIKE":m<0?"RATE CUT":bm>0?"BUYING BONDS":bm<0?"SELLING BONDS":drr>0?"RESERVES UP":drr<0?"RESERVES DOWN":"NO CHANGE";
+m=net;
+const c=m>0?"#dc2f45":m<0?"#e8790c":"#1756c9",bg=m>0?"#ffe0e4":m<0?"#fff1cc":"#e6f0ff";
+const arrow=m>0?`<path d="M250 112 v-70 m-22 26 l22 -28 l22 28" stroke="${c}" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`:m<0?`<path d="M250 36 v70 m-22 -26 l22 28 l22 -28" stroke="${c}" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`:`<path d="M226 66 h48 M226 86 h48" stroke="${c}" stroke-width="10" stroke-linecap="round"/>`;
+return sc(bg,`<ellipse cx="96" cy="136" rx="62" ry="6" fill="#00000022"/><rect x="46" y="116" width="100" height="18" rx="6" fill="#6b3f0c"/><rect x="46" y="116" width="100" height="5" rx="2" fill="#a06a1a"/><g class="swing"><path d="M98 100 L170 40" stroke="#a06a1a" stroke-width="9" stroke-linecap="round"/><rect x="62" y="90" width="64" height="26" rx="8" fill="#6b3f0c"/><rect x="62" y="90" width="64" height="7" rx="3" fill="#8a5a1a"/><rect x="74" y="90" width="6" height="26" fill="#ffd23f"/><rect x="108" y="90" width="6" height="26" fill="#ffd23f"/></g>${arrow}${T(160,30,20,c,word)}`);
 }
 let showD=false;
 const QUIET=["A quiet quarter. No big news.","The numbers came in about as expected.","Things are calm. Markets are waiting on you.","Economists can't agree on what you should do."];
 const INFO={
- infl:["Inflation","How fast prices are rising, compared with a year ago. The goal is 2%. Too high and money buys less. Too low can mean the economy is weak."],
- job:["Unemployment","The share of people who want a job but can't find one. Around 4% is healthy. Higher means people are struggling."],
- rate:["Interest rate","The rate you control. Raising it makes borrowing more expensive, which cools spending and prices. Lowering it makes borrowing cheaper, which helps jobs."],
- bonds:["Fed bond holdings","The Treasury bonds the Fed owns. Buying more pushes money into the economy and lowers long-term rates. Selling pulls money out. If holdings grow very large (over $6.5 trillion), people start to expect more inflation."],
- rr:["Reserve requirement","The share of deposits banks must hold back instead of lending. Higher means less lending and a slower economy; lower means more lending."]};
+infl:["Inflation","How fast prices are rising, compared with a year ago. The goal is 2%. Too high and money buys less. Too low can mean the economy is weak."],
+job:["Unemployment","The share of people who want a job but can't find one. Around 4% is healthy. Higher means people are struggling."],
+rate:["Interest rate","The rate you control. Raising it makes borrowing more expensive, which cools spending and prices. Lowering it makes borrowing cheaper, which helps jobs."],
+bonds:["Fed bond holdings","The Treasury bonds the Fed owns. Buying more pushes money into the economy and lowers long-term rates. Selling pulls money out. If holdings grow very large (over $6.5 trillion), people start to expect more inflation."],
+rr:["Reserve requirement","The share of deposits banks must hold back instead of lending. Higher means less lending and a slower economy; lower means more lending."]};
 const B0=4000,RR0=10,RRMOVE=2;
 const gB=x=>x.B??B0,gRR=x=>x.rr??RR0,gRE=x=>x.re??x.r;
 const effRate=(r,B,rr)=>r+0.35*(B0-B)/1000+0.12*(rr-RR0);
@@ -399,95 +399,94 @@ let S,pick=0;
 function rng(){S.seed=S.seed*16807%2147483647;return S.seed/2147483647}
 function noise(sd){return (rng()+rng()+rng()+rng()-2)*sd*1.7}
 function fresh(){
-  S={seed:(Date.now()%2147483646)+1,q:0,ev:[],log:[],over:false,lvl,tools:tset,
-    hist:[{q:-4,r:3.75,pi:4.6,u:3.6,e:3.4},{q:-3,r:4.25,pi:4.1,u:3.7,e:3.2},{q:-2,r:4.5,pi:3.7,u:3.9,e:3.1},{q:-1,r:4.5,pi:3.4,u:4.0,e:3.0}]};
-  const d=new Date();S.q0=d.getFullYear()*4+Math.floor(d.getMonth()/3)+1;
-  pickEvents();
+S={seed:(Date.now()%2147483646)+1,q:0,ev:[],log:[],over:false,lvl,tools:tset,
+hist:[{q:-4,r:3.75,pi:4.6,u:3.6,e:3.4},{q:-3,r:4.25,pi:4.1,u:3.7,e:3.2},{q:-2,r:4.5,pi:3.7,u:3.9,e:3.1},{q:-1,r:4.5,pi:3.4,u:4.0,e:3.0}]};
+const d=new Date();S.q0=d.getFullYear()*4+Math.floor(d.getMonth()/3)+1;
+pickEvents();
 }
 function mNum(m){const x=/^(\d{4})-(\d{2})$/.exec(m||"");return x?(+x[1])*12+(+x[2])-1:null}
 function pickEvents(){
-  const L=LV(),gap=Math.floor(15/L.n),d=new Date(),nowM=d.getFullYear()*12+d.getMonth();
-  const shuf=a=>{for(let i=a.length-1;i>0;i--){const j=Math.floor(rng()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
-  const ids=ALL.map((e,i)=>i).filter(i=>!ALL[i].em);
-  const age=i=>{const m=mNum(ALL[i].m);return m==null?null:nowM-m};
-  // news from the last 3 months first, then newer-to-older real news, then the classic stories
-  const recent=shuf(ids.filter(i=>{const a=age(i);return a!=null&&a>=0&&a<=3}));
-  const older=ids.filter(i=>{const a=age(i);return a!=null&&a>3}).sort((x,y)=>age(x)-age(y)).slice(0,Math.max(0,L.n-recent.length-1));
-  const classic=shuf(ids.filter(i=>age(i)==null));
-  const order=recent.concat(older,classic);
-  S.ev=[];
-  const picks=order.slice(0,L.n);shuf(picks);
-  picks.forEach((i,k)=>S.ev.push({i,at:1+k*gap+Math.floor(rng()*2)}));
-  if(L.em)S.ev.push({i:EVENTS.length+Math.floor(rng()*EMERG.length),at:3+Math.floor(rng()*9)});
+const L=LV(),gap=Math.floor(15/L.n),d=new Date(),nowM=d.getFullYear()*12+d.getMonth();
+const shuf=a=>{for(let i=a.length-1;i>0;i--){const j=Math.floor(rng()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const ids=ALL.map((e,i)=>i).filter(i=>!ALL[i].em);
+const age=i=>{const m=mNum(ALL[i].m);return m==null?null:nowM-m};
+const recent=shuf(ids.filter(i=>{const a=age(i);return a!=null&&a>=0&&a<=3}));
+const older=ids.filter(i=>{const a=age(i);return a!=null&&a>3}).sort((x,y)=>age(x)-age(y)).slice(0,Math.max(0,L.n-recent.length-1));
+const classic=shuf(ids.filter(i=>age(i)==null));
+const order=recent.concat(older,classic);
+S.ev=[];
+const picks=order.slice(0,L.n);shuf(picks);
+picks.forEach((i,k)=>S.ev.push({i,at:1+k*gap+Math.floor(rng()*2)}));
+if(L.em)S.ev.push({i:EVENTS.length+Math.floor(rng()*EMERG.length),at:3+Math.floor(rng()*9)});
 }
 function shocks(q){let d=0,s=0;for(const v of S.ev){const e=ALL[v.i],k=q-v.at;if(k>=0){d+=(e.d||[])[k]||0;s+=(e.s||[])[k]||0}}const c=LV().sc;return{d:d*c,s:s*c}}
 function step(r,noisy,bm,rrN){
-  const h=S.hist,last=h[h.length-1];
-  const B=Math.max(1000,Math.min(9000,gB(last)+(bm||0))),rr=rrN??gRR(last),drr=rr-gRR(last);
-  const re=effRate(r,B,rr);
-  const gap=0.4*(re-last.e-1)+0.6*(gRE(last)-h[h.length-2].e-1);
-  const sh=shocks(S.q),dRR=-0.2*drr-0.08*Math.abs(drr);
-  const ng=noisy?noise(0.3*LV().nz*(drr?1.4:1)):0,np=noisy?noise(0.18*LV().nz):0;
-  const g=2-0.9*gap+sh.d+dRR+ng;
-  const u=Math.max(2.8,last.u-0.4*(g-2)-0.05*(last.u-NATU));
-  const bx=0.02*(bm||0)/100+(B>6500?0.1:0);
-  const e=0.36*2+0.64*(0.5*last.pi+0.5*last.e)+bx;
-  const pi=Math.max(-2,e+0.3*(NATU-u)+sh.s+np);
-  return {q:S.q,r,pi,u,e,B,rr,re,c:{gap,dN:sh.d,dRR,sN:sh.s,bx,bm:bm||0}};
+const h=S.hist,last=h[h.length-1];
+const B=Math.max(1000,Math.min(9000,gB(last)+(bm||0))),rr=rrN??gRR(last),drr=rr-gRR(last);
+const re=effRate(r,B,rr);
+const gap=0.4*(re-last.e-1)+0.6*(gRE(last)-h[h.length-2].e-1);
+const sh=shocks(S.q),dRR=-0.2*drr-0.08*Math.abs(drr);
+const ng=noisy?noise(0.3*LV().nz*(drr?1.4:1)):0,np=noisy?noise(0.18*LV().nz):0;
+const g=2-0.9*gap+sh.d+dRR+ng;
+const u=Math.max(2.8,last.u-0.4*(g-2)-0.05*(last.u-NATU));
+const bx=0.02*(bm||0)/100+(B>6500?0.1:0);
+const e=0.36*2+0.64*(0.5*last.pi+0.5*last.e)+bx;
+const pi=Math.max(-2,e+0.3*(NATU-u)+sh.s+np);
+return {q:S.q,r,pi,u,e,B,rr,re,c:{gap,dN:sh.d,dRR,sN:sh.s,bx,bm:bm||0}};
 }
 function evNow(q,k){return S.ev.filter(v=>{const e=ALL[v.i],i=q-v.at;return i>=0&&Math.abs((e[k]||[])[i]||0)>0.01}).map(v=>ALL[v.i].h)}
 function whyHTML(prev,row){
-  const c=row.c;if(!c)return"";
-  const q=row.q,it=(t,v,bad)=>({t,v,bad});
-  const U=[],P=[];
-  const du=row.u-prev.u,dp=row.pi-prev.pi;
-  const pol=0.36*c.gap;
-  U.push(it(c.gap>0.3?"Your policy is tight: borrowing is expensive compared with inflation, so businesses hire less":c.gap<-0.3?"Your policy is loose: borrowing is cheap compared with inflation, so businesses hire more":"Your policy is about neutral, so it isn't pushing hiring much either way",pol));
-  const rrj=-0.4*c.dRR;if(Math.abs(c.dRR)>0.001)U.push(it("Your reserve rule change jolted bank lending",rrj));
-  const nd=-0.4*c.dN,nl=evNow(q,"d");if(nl.length)U.push(it("News: "+nl.join("; "),nd));
-  U.push(it("Random ups and downs, and jobs drifting back toward normal",du-pol-rrj-(nl.length?nd:0)));
-  const base=row.e-c.bx,ex=base-prev.pi;
-  P.push(it(ex<0?`Cooling expectations: people now expect about ${f1(base)} inflation, less than last quarter's ${f1(prev.pi)}, so businesses and workers asked for smaller price and wage increases`:`Rising expectations: people now expect about ${f1(base)} inflation, more than last quarter's ${f1(prev.pi)}, so businesses and workers asked for bigger price and wage increases`,ex));
-  const lb=0.3*(NATU-row.u);
-  P.push(it(row.u>NATU?"Jobs are harder to find (unemployment above about 4%), so wages and prices rise more slowly. This is how your rate choices reach inflation":"Jobs are plentiful (unemployment below about 4%), so wages and prices get pushed up. This is how your rate choices reach inflation",lb));
-  if(Math.abs(c.bx)>0.001)P.push(it(c.bm>0?"Your bond buying made people expect a bit more inflation":c.bm<0?"Your bond selling made people expect a bit less inflation":"The Fed's very large bond holdings made people expect more inflation",c.bx));
-  const sl=evNow(q,"s");if(sl.length)P.push(it("News: "+sl.join("; "),c.sN));
-  P.push(it("Random ups and downs",dp-ex-lb-c.bx-(sl.length?c.sN:0)));
-  const li=(arr)=>arr.filter(x=>Math.abs(x.v)>=0.05).sort((a,b)=>Math.abs(b.v)-Math.abs(a.v)).slice(0,4).map(x=>`<li><span>${x.t}</span><b class="${x.v>0?"up":"dn"}">${x.v>0?"▲ up ":"▼ down "}${Math.abs(x.v).toFixed(1)}</b></li>`).join("")||`<li><span>Nothing moved it much this time</span></li>`;
-  const mv=(n,a,b)=>Math.abs(b-a)<0.05?`${n} stayed at ${f1(b)}`:`${n} ${b>a?"rose":"fell"} from ${f1(a)} to ${f1(b)}`;
-  return `<h2>Why the numbers moved in ${lab(q)}</h2><div class="wcols"><div><h3>${mv("Unemployment",prev.u,row.u)}</h3><ul>${li(U)}</ul></div><div><h3>${mv("Inflation",prev.pi,row.pi)}</h3><ul>${li(P)}</ul></div></div><p class="wnote">Figures are in percentage points. "Your policy" counts this meeting and the one before, because rate changes take time to work.</p>`;
+const c=row.c;if(!c)return"";
+const q=row.q,it=(t,v,bad)=>({t,v,bad});
+const U=[],P=[];
+const du=row.u-prev.u,dp=row.pi-prev.pi;
+const pol=0.36*c.gap;
+U.push(it(c.gap>0.3?"Your policy is tight: borrowing is expensive compared with inflation, so businesses hire less":c.gap<-0.3?"Your policy is loose: borrowing is cheap compared with inflation, so businesses hire more":"Your policy is about neutral, so it isn't pushing hiring much either way",pol));
+const rrj=-0.4*c.dRR;if(Math.abs(c.dRR)>0.001)U.push(it("Your reserve rule change jolted bank lending",rrj));
+const nd=-0.4*c.dN,nl=evNow(q,"d");if(nl.length)U.push(it("News: "+nl.join("; "),nd));
+U.push(it("Random ups and downs, and jobs drifting back toward normal",du-pol-rrj-(nl.length?nd:0)));
+const base=row.e-c.bx,ex=base-prev.pi;
+P.push(it(ex<0?`Cooling expectations: people now expect about ${f1(base)} inflation, less than last quarter's ${f1(prev.pi)}, so businesses and workers asked for smaller price and wage increases`:`Rising expectations: people now expect about ${f1(base)} inflation, more than last quarter's ${f1(prev.pi)}, so businesses and workers asked for bigger price and wage increases`,ex));
+const lb=0.3*(NATU-row.u);
+P.push(it(row.u>NATU?"Jobs are harder to find (unemployment above about 4%), so wages and prices rise more slowly. This is how your rate choices reach inflation":"Jobs are plentiful (unemployment below about 4%), so wages and prices get pushed up. This is how your rate choices reach inflation",lb));
+if(Math.abs(c.bx)>0.001)P.push(it(c.bm>0?"Your bond buying made people expect a bit more inflation":c.bm<0?"Your bond selling made people expect a bit less inflation":"The Fed's very large bond holdings made people expect more inflation",c.bx));
+const sl=evNow(q,"s");if(sl.length)P.push(it("News: "+sl.join("; "),c.sN));
+P.push(it("Random ups and downs",dp-ex-lb-c.bx-(sl.length?c.sN:0)));
+const li=(arr)=>arr.filter(x=>Math.abs(x.v)>=0.05).sort((a,b)=>Math.abs(b.v)-Math.abs(a.v)).slice(0,4).map(x=>`<li><span>${x.t}</span><b class="${x.v>0?"up":"dn"}">${x.v>0?"▲ up ":"▼ down "}${Math.abs(x.v).toFixed(1)}</b></li>`).join("")||`<li><span>Nothing moved it much this time</span></li>`;
+const mv=(n,a,b)=>Math.abs(b-a)<0.05?`${n} stayed at ${f1(b)}`:`${n} ${b>a?"rose":"fell"} from ${f1(a)} to ${f1(b)}`;
+return `<h2>Why the numbers moved in ${lab(q)}</h2><div class="wcols"><div><h3>${mv("Unemployment",prev.u,row.u)}</h3><ul>${li(U)}</ul></div><div><h3>${mv("Inflation",prev.pi,row.pi)}</h3><ul>${li(P)}</ul></div></div><p class="wnote">Figures are in percentage points. "Your policy" counts this meeting and the one before, because rate changes take time to work.</p>`;
 }
 const loss=x=>(x.pi-2)**2+0.8*(x.u-NATU)**2;
 const last=()=>S.hist[S.hist.length-1];
 function headline(prev,m,bm,drr){
-  const parts=[];
-  if(m!==0||(!bm&&!drr))parts.push(rateHead(prev,m));
-  if(bm>0)parts.push("Fed buys "+money(bm)+" of bonds; mortgage rates dip");
-  if(bm<0)parts.push("Fed sells "+money(bm)+" of bonds; mortgage rates climb");
-  if(drr>0)parts.push("Tighter reserve rule squeezes bank lending");
-  if(drr<0)parts.push("Banks cheer looser reserve rule");
-  return parts.join(". ");
+const parts=[];
+if(m!==0||(!bm&&!drr))parts.push(rateHead(prev,m));
+if(bm>0)parts.push("Fed buys "+money(bm)+" of bonds; mortgage rates dip");
+if(bm<0)parts.push("Fed sells "+money(bm)+" of bonds; mortgage rates climb");
+if(drr>0)parts.push("Tighter reserve rule squeezes bank lending");
+if(drr<0)parts.push("Banks cheer looser reserve rule");
+return parts.join(". ");
 }
 function rateHead(prev,m){
-  if(m>0&&prev.pi<2.3)return"Critics: why raise rates with inflation near 2%?";
-  if(m<0&&prev.pi>3.2)return"Worry: cutting rates while prices are still hot";
-  if(m>0&&prev.u>5.5)return"Job seekers upset as rates go up";
-  if(m<0&&prev.u>5)return"Relief for workers as rates come down";
-  if(m>=0.5)return"Big rate hike! Loans get pricier";
-  if(m>0)return"Rates go up a little";
-  if(m<=-0.5)return"Big rate cut! Stocks jump";
-  if(m<0)return"Rates come down a little";
-  return"No change this time";
+if(m>0&&prev.pi<2.3)return"Critics: why raise rates with inflation near 2%?";
+if(m<0&&prev.pi>3.2)return"Worry: cutting rates while prices are still hot";
+if(m>0&&prev.u>5.5)return"Job seekers upset as rates go up";
+if(m<0&&prev.u>5)return"Relief for workers as rates come down";
+if(m>=0.5)return"Big rate hike! Loans get pricier";
+if(m>0)return"Rates go up a little";
+if(m<=-0.5)return"Big rate cut! Stocks jump";
+if(m<0)return"Rates come down a little";
+return"No change this time";
 }
 const snd={on:true,ctx:null,
-  ac(){if(!this.on)return null;try{if(!this.ctx)this.ctx=new(window.AudioContext||window.webkitAudioContext)();if(this.ctx.state==="suspended")this.ctx.resume();return this.ctx}catch(e){return null}},
-  tone(f,t0,d,type,vol,f2){const c=this.ac();if(!c)return;const o=c.createOscillator(),g=c.createGain(),t=c.currentTime+t0;o.type=type||"sine";o.frequency.setValueAtTime(f,t);if(f2)o.frequency.exponentialRampToValueAtTime(f2,t+d);g.gain.setValueAtTime(0.0001,t);g.gain.exponentialRampToValueAtTime(vol||0.2,t+0.01);g.gain.exponentialRampToValueAtTime(0.0001,t+d);o.connect(g).connect(c.destination);o.start(t);o.stop(t+d+0.05)},
-  knock(t0){const c=this.ac();if(!c)return;const n=c.sampleRate*0.12,b=c.createBuffer(1,n,c.sampleRate),d=b.getChannelData(0);for(let i=0;i<n;i++)d[i]=(Math.random()*2-1)*(1-i/n)**4;const s=c.createBufferSource(),f=c.createBiquadFilter(),g=c.createGain(),t=c.currentTime+t0;s.buffer=b;f.type="lowpass";f.frequency.value=900;g.gain.value=0.9;s.connect(f).connect(g).connect(c.destination);s.start(t);this.tone(150,t0,0.18,"sine",0.5,60)},
-  gavel(){this.knock(0);this.knock(0.22)},
-  alert(){for(let i=0;i<3;i++){this.tone(880,i*0.5,0.22,"square",0.06);this.tone(660,i*0.5+0.25,0.22,"square",0.06)}},
-  tick(pi){this.tone(500+Math.max(0,Math.min(8,pi))*70,0,0.06,"triangle",0.06)},
-  result(good){(good?[523,659,784]:[440,349]).forEach((f,i)=>this.tone(f,i*0.12,0.35,"sine",0.16))},
-  final(good){(good?[523,659,784,1047]:[392,370,349,330]).forEach((f,i)=>this.tone(f,i*0.2,good?0.45:0.5,good?"triangle":"sawtooth",good?0.18:0.07))}
+ac(){if(!this.on)return null;try{if(!this.ctx)this.ctx=new(window.AudioContext||window.webkitAudioContext)();if(this.ctx.state==="suspended")this.ctx.resume();return this.ctx}catch(e){return null}},
+tone(f,t0,d,type,vol,f2){const c=this.ac();if(!c)return;const o=c.createOscillator(),g=c.createGain(),t=c.currentTime+t0;o.type=type||"sine";o.frequency.setValueAtTime(f,t);if(f2)o.frequency.exponentialRampToValueAtTime(f2,t+d);g.gain.setValueAtTime(0.0001,t);g.gain.exponentialRampToValueAtTime(vol||0.2,t+0.01);g.gain.exponentialRampToValueAtTime(0.0001,t+d);o.connect(g).connect(c.destination);o.start(t);o.stop(t+d+0.05)},
+knock(t0){const c=this.ac();if(!c)return;const n=c.sampleRate*0.12,b=c.createBuffer(1,n,c.sampleRate),d=b.getChannelData(0);for(let i=0;i<n;i++)d[i]=(Math.random()*2-1)*(1-i/n)**4;const s=c.createBufferSource(),f=c.createBiquadFilter(),g=c.createGain(),t=c.currentTime+t0;s.buffer=b;f.type="lowpass";f.frequency.value=900;g.gain.value=0.9;s.connect(f).connect(g).connect(c.destination);s.start(t);this.tone(150,t0,0.18,"sine",0.5,60)},
+gavel(){this.knock(0);this.knock(0.22)},
+alert(){for(let i=0;i<3;i++){this.tone(880,i*0.5,0.22,"square",0.06);this.tone(660,i*0.5+0.25,0.22,"square",0.06)}},
+tick(pi){this.tone(500+Math.max(0,Math.min(8,pi))*70,0,0.06,"triangle",0.06)},
+result(good){(good?[523,659,784]:[440,349]).forEach((f,i)=>this.tone(f,i*0.12,0.35,"sine",0.16))},
+final(good){(good?[523,659,784,1047]:[392,370,349,330]).forEach((f,i)=>this.tone(f,i*0.2,good?0.45:0.5,good?"triangle":"sawtooth",good?0.18:0.07))}
 };
 try{snd.on=localStorage.getItem("fedSound")!=="off"}catch(e){}
 const sndLabel=()=>{$("sndBtn").textContent=snd.on?"Sound: on":"Sound: off";$("sndBtn").setAttribute("aria-pressed",snd.on)};
@@ -498,206 +497,211 @@ const DUR=2600;
 const ease=p=>p<.5?4*p*p*p:1-(-2*p+2)**3/2;
 function cur(){if(!anim)return last();const{prev:a,row:b,p}=anim;return{...b,q:a.q+p,pi:a.pi+(b.pi-a.pi)*p,u:a.u+(b.u-a.u)*p}}
 function view(){return anim?[...S.hist.slice(0,-1),cur()]:S.hist}
+function gsig(){let x=S.seed+"|"+S.q+"|"+(S.lvl||"")+"|"+(S.tools||"");for(const r of S.hist)x+=[r.q,r.r,r.pi,r.u,r.e,r.B,r.rr].map(v=>Math.round((+v||0)*1000)).join(",")+";";let h=5381;for(let i=0;i<x.length;i++)h=((h*33)^x.charCodeAt(i))>>>0;return h}
+let GUARD=null;
+function seal(){GUARD={h:S.hist.map(r=>({...r})),q:S.q,seed:S.seed,sig:gsig()}}
+function guardCheck(){if(!GUARD||busy)return;if(gsig()!==GUARD.sig){S.hist=GUARD.h.map(r=>({...r}));S.q=GUARD.q;S.seed=GUARD.seed;S.over=!!S.over&&S.q>=TERM?S.over:S.over;pick=last().r;pickB=0;pickRR=gRR(last());render()}}
 function decide(){
-  if(S.over||busy)return;
-  const prev=last(),m=pick-prev.r,bm=toolsOn()?pickB:0,rrN=toolsOn()?pickRR:gRR(prev),drr=rrN-gRR(prev);
-  const row=step(pick,true,bm,rrN);
-  busy=true;showD=true;S.hist.push(row);$("dpic").innerHTML=decPic(m,bm,drr);sceneAnnounce(m,bm,drr);
-  anim={prev,row,m,bm,drr,p:0,t0:0,tk:-1};
-  lever();whyCard();
-  $("after").textContent=m===0?"The rate stays at "+fx(row.r)+". Watching the economy respond…":"The rate is now "+fx(row.r)+". Watching the economy respond…";
-  snd.gavel();
-  setTimeout(()=>requestAnimationFrame(tick),500);
+if(S.over||busy)return;
+guardCheck();
+if(S.over)return;
+const prev=last(),m=pick-prev.r,bm=toolsOn()?pickB:0,rrN=toolsOn()?pickRR:gRR(prev),drr=rrN-gRR(prev);
+const row=step(pick,true,bm,rrN);
+busy=true;showD=true;S.hist.push(row);$("dpic").innerHTML=decPic(m,bm,drr);sceneAnnounce(m,bm,drr);
+anim={prev,row,m,bm,drr,p:0,t0:0,tk:-1};
+lever();whyCard();
+$("after").textContent=m===0?"The rate stays at "+fx(row.r)+". Watching the economy respond…":"The rate is now "+fx(row.r)+". Watching the economy respond…";
+snd.gavel();
+setTimeout(()=>requestAnimationFrame(tick),500);
 }
 function tick(t){
-  if(!anim.t0)anim.t0=t;
-  const raw=Math.min(1,(t-anim.t0)/DUR);
-  anim.p=ease(raw);
-  const k=Math.floor(raw*14);
-  if(k!==anim.tk&&raw<1){anim.tk=k;snd.tick(anim.prev.pi+(anim.row.pi-anim.prev.pi)*anim.p)}
-  stats();draw();
-  if(raw<1)requestAnimationFrame(tick);else finish();
+if(!anim.t0)anim.t0=t;
+const raw=Math.min(1,(t-anim.t0)/DUR);
+anim.p=ease(raw);
+const k=Math.floor(raw*14);
+if(k!==anim.tk&&raw<1){anim.tk=k;snd.tick(anim.prev.pi+(anim.row.pi-anim.prev.pi)*anim.p)}
+stats();draw();
+if(raw<1)requestAnimationFrame(tick);else finish();
 }
 function finish(){
-  const{prev,row,m,bm,drr}=anim;anim=null;busy=false;
-  const h=headline(prev,m,bm,drr);
-  S.log.push({q:S.q,m,bm,drr,rr:row.rr,B:row.B,r:row.r,pi:row.pi,u:row.u,h,why:whyHTML(prev,row)});
-  S.q++;
-  $("after").textContent="In the papers: "+h;
-  const better=loss(row)<=loss(prev);
-  pick=last().r;pickB=0;pickRR=gRR(last());
-  if(row.pi>LV().piMax||row.u>LV().uMax)end(true);else if(S.q>=TERM)end(false);else{snd.result(better);const em=S.ev.find(v=>v.at===S.q&&ALL[v.i].em);if(em)setTimeout(()=>snd.alert(),700)}
-  render();
+const{prev,row,m,bm,drr}=anim;anim=null;busy=false;
+const h=headline(prev,m,bm,drr);
+S.log.push({q:S.q,m,bm,drr,rr:row.rr,B:row.B,r:row.r,pi:row.pi,u:row.u,h,why:whyHTML(prev,row)});
+S.q++;seal();
+$("after").textContent="In the papers: "+h;
+const better=loss(row)<=loss(prev);
+pick=last().r;pickB=0;pickRR=gRR(last());
+if(row.pi>LV().piMax||row.u>LV().uMax)end(true);else if(S.q>=TERM)end(false);else{snd.result(better);const em=S.ev.find(v=>v.at===S.q&&ALL[v.i].em);if(em)setTimeout(()=>snd.alert(),700)}
+render();
 }
-
 function evDesc(e){
-  const s=(e.s||[]).reduce((a,b)=>a+b,0),d=(e.d||[]).reduce((a,b)=>a+b,0),bits=[];
-  if(s>0.3)bits.push("pushed prices up");else if(s<-0.3)bits.push("held prices down");
-  if(d>0.3)bits.push("boosted spending and hiring");else if(d<-0.3)bits.push("slowed spending and cost jobs");
-  return bits.join(", ");
+const s=(e.s||[]).reduce((a,b)=>a+b,0),d=(e.d||[]).reduce((a,b)=>a+b,0),bits=[];
+if(s>0.3)bits.push("pushed prices up");else if(s<-0.3)bits.push("held prices down");
+if(d>0.3)bits.push("boosted spending and hiring");else if(d<-0.3)bits.push("slowed spending and cost jobs");
+return bits.join(", ");
 }
 function summary(){
-  const H=q=>S.hist.find(x=>x.q===q),s0=H(-1),l=last();
-  const arrow=(a,b,goal)=>{const d=b-a;if(Math.abs(d)<0.05)return"stayed at "+f1(b);const c=Math.abs(b-goal)<=Math.abs(a-goal)?"dn":"up";return`<span class="${c}">${d>0?"rose":"fell"} from ${f1(a)} to ${f1(b)}</span>`};
-  const ph=[];
-  for(const x of S.log){const dir=x.m>0?"raise":x.m<0?"cut":"hold",p=ph[ph.length-1];if(p&&p.dir===dir){p.to=x.q;p.n++;p.tot+=x.m}else ph.push({dir,from:x.q,to:x.q,n:1,tot:x.m})}
-  const tm=n=>n===1?"once":n===2?"twice":n+" times";
-  const nR=S.log.filter(x=>x.m>0).length,nC=S.log.filter(x=>x.m<0).length,nH=S.log.length-nR-nC;
-  const piWay=x=>Math.abs(x-2)<=0.5?"close to the 2% goal":x>2?(x-2).toFixed(1)+" points above the 2% goal":(2-x).toFixed(1)+" points below the 2% goal";
-  const uWay=x=>Math.abs(x-NATU)<=0.6?"close to the healthy level of about 4%":x>NATU?"above the healthy level of about 4%":"very low, which can overheat the economy";
-  let o=`<h3>How your term went</h3><p>You started with inflation at ${f1(s0.pi)}, unemployment at ${f1(s0.u)} and the interest rate at ${fx(s0.r)}. ${S.log.length<TERM?`Your term was cut short after ${S.log.length} meetings. In that time you`:`Over ${S.log.length} meetings you`} raised the rate ${tm(nR)}, cut it ${tm(nC)} and held it ${tm(nH)}, ending at ${fx(l.r)}. You finished with inflation ${piWay(l.pi)} and unemployment ${uWay(l.u)}.</p><h3>What your choices did, step by step</h3><ol class="ph">`;
-  const seen={};
-  for(const p of ph){
-    const a=H(p.from-1),b=H(p.to),rows=S.hist.filter(x=>x.q>=p.from&&x.q<=p.to);
-    const real=rows.reduce((t,x)=>t+(gRE(x)-x.e),0)/rows.length;
-    const plog=S.log.filter(x=>x.q>=p.from&&x.q<=p.to),pb=plog.reduce((t,x)=>t+(x.bm||0),0),prr0=gRR(a),prr1=gRR(b);
-    const eqv=Math.abs(gRE(b)-b.r)>=0.2,rt=eqv?`policy (counting your bonds and reserve rule) worked like a ${fx(gRE(b))} rate`:`a ${fx(b.r)} rate`,Rt=rt.charAt(0).toUpperCase()+rt.slice(1);
-    let extra="";
-    if(pb)extra+=` You also ${pb>0?"bought":"sold"} ${money(pb)} of bonds${pb>0?", which pushed long-term rates down":", which pushed long-term rates up"}.`;
-    if(prr1!==prr0)extra+=` You ${prr1>prr0?"raised":"lowered"} the reserve requirement from ${prr0}% to ${prr1}%, which ${prr1>prr0?"cut":"boosted"} bank lending right away.`;
-    const when=p.from===p.to?lab(p.from):lab(p.from)+" to "+lab(p.to);
-    const what=p.dir==="hold"?`You kept the rate at ${fx(b.r)}${p.n>1?" for "+p.n+" meetings":""}`:`You ${p.dir==="raise"?"raised":"cut"} the rate ${p.n>1?tm(p.n)+", by a total of ":"by "}${Math.abs(p.tot).toFixed(2)} points, to ${fx(b.r)}`;
-    let why=seen[p.dir]?(p.dir==="raise"?"A higher rate slows spending and hiring.":p.dir==="cut"?"A lower rate encourages spending and hiring.":"Holding still has an effect."):p.dir==="raise"?"Raising rates makes loans for homes, cars and businesses more expensive, so people spend and hire less. That cools prices but costs some jobs.":p.dir==="cut"?"Cutting rates makes borrowing cheaper, so people and businesses spend and hire more. That helps jobs but can push prices up.":"Holding still has an effect.";
-    seen[p.dir]=1;
-    const stance=real>1.6?"tight":real<0.4?"loose":"neutral";
-    if(stance==="tight"&&p.dir==="cut")why+=` But even after the cut, ${rt} was still high compared with inflation, so it kept squeezing spending.`;
-    else if(stance==="loose"&&p.dir==="raise")why+=` But even after the raise, ${rt} was still low compared with inflation, so it kept encouraging spending.`;
-    else if(stance==="tight")why+=` After allowing for inflation, ${rt} was high, so it kept squeezing spending${p.dir==="hold"?" even without a change":""}.`;
-    else if(stance==="loose")why+=` After allowing for inflation, ${rt} was low, so it kept encouraging spending${p.dir==="hold"?" even without a change":""}.`;
-    else why+=` After allowing for inflation, the rate was roughly neutral: neither pushing the economy hard nor holding it back.`;
-    why+=extra;
-    const piD=b.pi-a.pi,uD=b.u-a.u;
-    const evs=S.ev.filter(v=>v.at>=p.from-1&&v.at<=p.to).map(v=>ALL[v.i]);
-    let res="";
-    if(stance==="tight"&&b.pi<1.6&&uD>0){res=seen.low?"Again, the rate was too high for an economy this weak.":"Inflation was already below the 2% goal, so the high rate was doing more harm than good: prices kept sinking and more people lost jobs. Cutting faster would have helped.";seen.low=1}
-    else if(stance==="loose"&&b.pi>2.6&&uD<0&&b.u<NATU-0.4)res="Unemployment was already low, so the low rate mostly added to inflation. Raising sooner would have helped.";
-    else if(stance==="tight"&&piD<0&&uD>0)res="That's the classic trade-off: prices cooled, but unemployment went up.";
-    else if(stance==="tight"&&piD<0)res="Prices cooled without a big hit to jobs. Nicely done.";
-    else if(stance==="loose"&&uD<0&&piD>0)res="That's the other side of the trade-off: more jobs, but prices heated up.";
-    else if(stance==="loose"&&uD<0)res="Jobs improved without much extra inflation.";
-    else if(evs.length)res="Here the news pushed the economy more than your rate did.";
-    else res="Some of this came from earlier decisions. Rate changes take a few meetings to fully show up.";
-    const news=evs.length?`<br>News during this stretch: ${evs.map(e=>e.h+(evDesc(e)?" ("+evDesc(e)+")":"")).join("; ")}.`:"";
-    o+=`<li class="${p.dir}"><b>${when}: ${what}.</b><div class="mv"><span>Inflation ${arrow(a.pi,b.pi,2)}</span><span>Unemployment ${arrow(a.u,b.u,NATU)}</span></div>${why} ${res}${news}</li>`;
-  }
-  const lag=ph.length>1?"Notice how the results of a decision often showed up a meeting or two later.":"";
-  const tip=l.pi>2.5&&l.u<=NATU+0.6?"Next time, try raising rates earlier or holding them high a little longer to bring inflation down.":l.u>NATU+0.6&&l.pi<=2.5?"Next time, try cutting a little sooner once inflation is near 2%, so fewer people lose their jobs.":l.pi>2.5&&l.u>NATU+0.6?"Shocks hit both goals at once here. That's the hardest spot for a Fed chair: it forces a choice between prices and jobs.":"You balanced both goals. That's what a soft landing looks like.";
-  if(S.log.some(x=>x.bm||x.drr)||gB(l)!==B0||gRR(l)!==RR0){
-    const bought=S.log.reduce((t,x)=>t+(x.bm>0?x.bm:0),0),sold=S.log.reduce((t,x)=>t+(x.bm<0?-x.bm:0),0),nrr=S.log.filter(x=>x.drr).length;
-    const qe=0.35*(B0-gB(l))/1000,rq=0.12*(gRR(l)-RR0);
-    const like=v=>Math.abs(v)<0.05?"had almost no lasting effect":`worked like ${v<0?"cutting":"raising"} the interest rate by about ${Math.abs(v).toFixed(2)} points`;
-    o+=`</ol><h3>Your other tools</h3><p><b>Treasury bonds:</b> you bought ${money(bought)} and sold ${money(sold)}, so the Fed ended up holding ${money(gB(l))} (it started at ${money(B0)}). That ${like(qe)}.${gB(l)>6500?" Holdings that large made people expect more inflation.":""}</p><p><b>Reserve requirement:</b> ${nrr?`you changed it ${tm(nrr)}, ending at ${gRR(l)}% (it started at ${RR0}%). That ${like(rq)}. Each change also gave banks a jolt that quarter, which is why real central banks rarely use this tool.`:`you left it at ${RR0}% all term. That's what the real Fed usually does, because changes jolt the banks.`}</p><ol class="ph">`;
-  }
-  return o+`</ol><p class="lesson"><b>The lesson:</b> ${lag} ${tip}</p>`;
+const H=q=>S.hist.find(x=>x.q===q),s0=H(-1),l=last();
+const arrow=(a,b,goal)=>{const d=b-a;if(Math.abs(d)<0.05)return"stayed at "+f1(b);const c=Math.abs(b-goal)<=Math.abs(a-goal)?"dn":"up";return`<span class="${c}">${d>0?"rose":"fell"} from ${f1(a)} to ${f1(b)}</span>`};
+const ph=[];
+for(const x of S.log){const dir=x.m>0?"raise":x.m<0?"cut":"hold",p=ph[ph.length-1];if(p&&p.dir===dir){p.to=x.q;p.n++;p.tot+=x.m}else ph.push({dir,from:x.q,to:x.q,n:1,tot:x.m})}
+const tm=n=>n===1?"once":n===2?"twice":n+" times";
+const nR=S.log.filter(x=>x.m>0).length,nC=S.log.filter(x=>x.m<0).length,nH=S.log.length-nR-nC;
+const piWay=x=>Math.abs(x-2)<=0.5?"close to the 2% goal":x>2?(x-2).toFixed(1)+" points above the 2% goal":(2-x).toFixed(1)+" points below the 2% goal";
+const uWay=x=>Math.abs(x-NATU)<=0.6?"close to the healthy level of about 4%":x>NATU?"above the healthy level of about 4%":"very low, which can overheat the economy";
+let o=`<h3>How your term went</h3><p>You started with inflation at ${f1(s0.pi)}, unemployment at ${f1(s0.u)} and the interest rate at ${fx(s0.r)}. ${S.log.length<TERM?`Your term was cut short after ${S.log.length} meetings. In that time you`:`Over ${S.log.length} meetings you`} raised the rate ${tm(nR)}, cut it ${tm(nC)} and held it ${tm(nH)}, ending at ${fx(l.r)}. You finished with inflation ${piWay(l.pi)} and unemployment ${uWay(l.u)}.</p><h3>What your choices did, step by step</h3><ol class="ph">`;
+const seen={};
+for(const p of ph){
+const a=H(p.from-1),b=H(p.to),rows=S.hist.filter(x=>x.q>=p.from&&x.q<=p.to);
+const real=rows.reduce((t,x)=>t+(gRE(x)-x.e),0)/rows.length;
+const plog=S.log.filter(x=>x.q>=p.from&&x.q<=p.to),pb=plog.reduce((t,x)=>t+(x.bm||0),0),prr0=gRR(a),prr1=gRR(b);
+const eqv=Math.abs(gRE(b)-b.r)>=0.2,rt=eqv?`policy (counting your bonds and reserve rule) worked like a ${fx(gRE(b))} rate`:`a ${fx(b.r)} rate`,Rt=rt.charAt(0).toUpperCase()+rt.slice(1);
+let extra="";
+if(pb)extra+=` You also ${pb>0?"bought":"sold"} ${money(pb)} of bonds${pb>0?", which pushed long-term rates down":", which pushed long-term rates up"}.`;
+if(prr1!==prr0)extra+=` You ${prr1>prr0?"raised":"lowered"} the reserve requirement from ${prr0}% to ${prr1}%, which ${prr1>prr0?"cut":"boosted"} bank lending right away.`;
+const when=p.from===p.to?lab(p.from):lab(p.from)+" to "+lab(p.to);
+const what=p.dir==="hold"?`You kept the rate at ${fx(b.r)}${p.n>1?" for "+p.n+" meetings":""}`:`You ${p.dir==="raise"?"raised":"cut"} the rate ${p.n>1?tm(p.n)+", by a total of ":"by "}${Math.abs(p.tot).toFixed(2)} points, to ${fx(b.r)}`;
+let why=seen[p.dir]?(p.dir==="raise"?"A higher rate slows spending and hiring.":p.dir==="cut"?"A lower rate encourages spending and hiring.":"Holding still has an effect."):p.dir==="raise"?"Raising rates makes loans for homes, cars and businesses more expensive, so people spend and hire less. That cools prices but costs some jobs.":p.dir==="cut"?"Cutting rates makes borrowing cheaper, so people and businesses spend and hire more. That helps jobs but can push prices up.":"Holding still has an effect.";
+seen[p.dir]=1;
+const stance=real>1.6?"tight":real<0.4?"loose":"neutral";
+if(stance==="tight"&&p.dir==="cut")why+=` But even after the cut, ${rt} was still high compared with inflation, so it kept squeezing spending.`;
+else if(stance==="loose"&&p.dir==="raise")why+=` But even after the raise, ${rt} was still low compared with inflation, so it kept encouraging spending.`;
+else if(stance==="tight")why+=` After allowing for inflation, ${rt} was high, so it kept squeezing spending${p.dir==="hold"?" even without a change":""}.`;
+else if(stance==="loose")why+=` After allowing for inflation, ${rt} was low, so it kept encouraging spending${p.dir==="hold"?" even without a change":""}.`;
+else why+=` After allowing for inflation, the rate was roughly neutral: neither pushing the economy hard nor holding it back.`;
+why+=extra;
+const piD=b.pi-a.pi,uD=b.u-a.u;
+const evs=S.ev.filter(v=>v.at>=p.from-1&&v.at<=p.to).map(v=>ALL[v.i]);
+let res="";
+if(stance==="tight"&&b.pi<1.6&&uD>0){res=seen.low?"Again, the rate was too high for an economy this weak.":"Inflation was already below the 2% goal, so the high rate was doing more harm than good: prices kept sinking and more people lost jobs. Cutting faster would have helped.";seen.low=1}
+else if(stance==="loose"&&b.pi>2.6&&uD<0&&b.u<NATU-0.4)res="Unemployment was already low, so the low rate mostly added to inflation. Raising sooner would have helped.";
+else if(stance==="tight"&&piD<0&&uD>0)res="That's the classic trade-off: prices cooled, but unemployment went up.";
+else if(stance==="tight"&&piD<0)res="Prices cooled without a big hit to jobs. Nicely done.";
+else if(stance==="loose"&&uD<0&&piD>0)res="That's the other side of the trade-off: more jobs, but prices heated up.";
+else if(stance==="loose"&&uD<0)res="Jobs improved without much extra inflation.";
+else if(evs.length)res="Here the news pushed the economy more than your rate did.";
+else res="Some of this came from earlier decisions. Rate changes take a few meetings to fully show up.";
+const news=evs.length?`<br>News during this stretch: ${evs.map(e=>e.h+(evDesc(e)?" ("+evDesc(e)+")":"")).join("; ")}.`:"";
+o+=`<li class="${p.dir}"><b>${when}: ${what}.</b><div class="mv"><span>Inflation ${arrow(a.pi,b.pi,2)}</span><span>Unemployment ${arrow(a.u,b.u,NATU)}</span></div>${why} ${res}${news}</li>`;
+}
+const lag=ph.length>1?"Notice how the results of a decision often showed up a meeting or two later.":"";
+const tip=l.pi>2.5&&l.u<=NATU+0.6?"Next time, try raising rates earlier or holding them high a little longer to bring inflation down.":l.u>NATU+0.6&&l.pi<=2.5?"Next time, try cutting a little sooner once inflation is near 2%, so fewer people lose their jobs.":l.pi>2.5&&l.u>NATU+0.6?"Shocks hit both goals at once here. That's the hardest spot for a Fed chair: it forces a choice between prices and jobs.":"You balanced both goals. That's what a soft landing looks like.";
+if(S.log.some(x=>x.bm||x.drr)||gB(l)!==B0||gRR(l)!==RR0){
+const bought=S.log.reduce((t,x)=>t+(x.bm>0?x.bm:0),0),sold=S.log.reduce((t,x)=>t+(x.bm<0?-x.bm:0),0),nrr=S.log.filter(x=>x.drr).length;
+const qe=0.35*(B0-gB(l))/1000,rq=0.12*(gRR(l)-RR0);
+const like=v=>Math.abs(v)<0.05?"had almost no lasting effect":`worked like ${v<0?"cutting":"raising"} the interest rate by about ${Math.abs(v).toFixed(2)} points`;
+o+=`</ol><h3>Your other tools</h3><p><b>Treasury bonds:</b> you bought ${money(bought)} and sold ${money(sold)}, so the Fed ended up holding ${money(gB(l))} (it started at ${money(B0)}). That ${like(qe)}.${gB(l)>6500?" Holdings that large made people expect more inflation.":""}</p><p><b>Reserve requirement:</b> ${nrr?`you changed it ${tm(nrr)}, ending at ${gRR(l)}% (it started at ${RR0}%). That ${like(rq)}. Each change also gave banks a jolt that quarter, which is why real central banks rarely use this tool.`:`you left it at ${RR0}% all term. That's what the real Fed usually does, because changes jolt the banks.`}</p><ol class="ph">`;
+}
+return o+`</ol><p class="lesson"><b>The lesson:</b> ${lag} ${tip}</p>`;
 }
 function end(fired){
-  S.over=true;
-  const t=S.hist.filter(x=>x.q>=0),l=t[t.length-1];
-  const avg=LV().gr*t.reduce((s,x)=>s+loss(x),0)/t.length;
-  const grade=avg<0.6?"A":avg<1.2?"B":avg<2.2?"C":avg<3.5?"D":"F";
-  let h,p;
-  if(fired){h="You've been asked to resign";p=l.pi>LV().piMax?"Prices rose so fast that people lost faith in the Fed.":"Too many people lost their jobs."}
-  else if(grade==="A"){h="Reappointed! A perfect landing";p="Prices are back near 2% and jobs held up. Great work, Chief."}
-  else if(grade==="B"){h="Reappointed for a second term";p="A few bumps, but the economy ended in good shape."}
-  else if(grade==="C"){h="Reappointed, just barely";p="The vote was close. You let inflation or unemployment drift too far for a while."}
-  else{h="Not reappointed";p="Inflation and jobs were off target for too long. Try again with a new plan."}
-  $("vh").textContent=h;$("vp").textContent=p;
-  snd.final(!fired&&grade!=="D"&&grade!=="F");
-  $("vs").innerHTML=summary();
-  $("vg").innerHTML=[["Grade",fired?"F":grade],["Final inflation",f1(l.pi)],["Final unemployment",f1(l.u)]].map(([k,v])=>`<div><small>${k}</small><b>${v}</b></div>`).join("");
-  $("over").classList.add("on");$("again").focus();
+S.over=true;
+const t=S.hist.filter(x=>x.q>=0),l=t[t.length-1];
+const avg=LV().gr*t.reduce((s,x)=>s+loss(x),0)/t.length;
+const grade=avg<0.6?"A":avg<1.2?"B":avg<2.2?"C":avg<3.5?"D":"F";
+let h,p;
+if(fired){h="You've been asked to resign";p=l.pi>LV().piMax?"Prices rose so fast that people lost faith in the Fed.":"Too many people lost their jobs."}
+else if(grade==="A"){h="Reappointed! A perfect landing";p="Prices are back near 2% and jobs held up. Great work, Chief."}
+else if(grade==="B"){h="Reappointed for a second term";p="A few bumps, but the economy ended in good shape."}
+else if(grade==="C"){h="Reappointed, just barely";p="The vote was close. You let inflation or unemployment drift too far for a while."}
+else{h="Not reappointed";p="Inflation and jobs were off target for too long. Try again with a new plan."}
+$("vh").textContent=h;$("vp").textContent=p;
+snd.final(!fired&&grade!=="D"&&grade!=="F");
+$("vs").innerHTML=summary();
+$("vg").innerHTML=[["Grade",fired?"F":grade],["Final inflation",f1(l.pi)],["Final unemployment",f1(l.u)]].map(([k,v])=>`<div><small>${k}</small><b>${v}</b></div>`).join("");
+$("over").classList.add("on");$("again").focus();
 }
 function chip(v,goal,tol){return Math.abs(v-goal)<=tol?'<span class="chip ok">On target</span>':v>goal?'<span class="chip hi">Too high</span>':'<span class="chip lo">Too low</span>'}
 function stats(){
-  const a=cur();
-  const cell=(c,k,v,g,ch)=>`<div class="st ${c}"><div class="hd"><small>${k}</small><button class="q" data-i="${c}" aria-label="What is ${k}?">?</button></div><b>${v}</b><span class="goal">${g}${ch||""}</span></div>`;
-  $("stats").classList.toggle("two",toolsOn());
-  $("stats").innerHTML=cell("infl","Inflation",f1(a.pi),"Goal: 2%",chip(a.pi,2,0.5))+cell("job","Unemployment",f1(a.u),"Goal: about 4%",chip(a.u,NATU,0.6))+cell("rate","Interest rate",fx(a.r),"You set this")+(toolsOn()?cell("bonds","Fed bonds",money(gB(a)),gB(a)>6500?"Very large!":"Bonds the Fed owns")+cell("rr","Reserve rule",gRR(a)+"%","Banks must hold back"):"");
-  $("mtg").textContent=S.over?"Done":(S.q+1)+" of "+TERM;
-  $("lvchip").textContent=LV().name+" level"+(toolsOn()?"":" · rate only");
-  $("prog").innerHTML=Array.from({length:TERM},(_,i)=>`<i class="${i<S.q?"d":i===S.q&&!S.over?"c":""}"></i>`).join("");
-  const t=a.pi-2;
-  $("chartTitle").textContent=S.q===0?"Inflation is falling but still above 2%":t>1?"Prices are rising too fast":t<-0.7?"Inflation is now below the goal":a.u>5.5?"More people are out of work":Math.abs(t)<0.5&&a.u<5?"Both goals are close!":"Inflation is "+(t>0?"above":"below")+" the goal";
+const a=cur();
+const cell=(c,k,v,g,ch)=>`<div class="st ${c}"><div class="hd"><small>${k}</small><button class="q" data-i="${c}" aria-label="What is ${k}?">?</button></div><b>${v}</b><span class="goal">${g}${ch||""}</span></div>`;
+$("stats").classList.toggle("two",toolsOn());
+$("stats").innerHTML=cell("infl","Inflation",f1(a.pi),"Goal: 2%",chip(a.pi,2,0.5))+cell("job","Unemployment",f1(a.u),"Goal: about 4%",chip(a.u,NATU,0.6))+cell("rate","Interest rate",fx(a.r),"You set this")+(toolsOn()?cell("bonds","Fed bonds",money(gB(a)),gB(a)>6500?"Very large!":"Bonds the Fed owns")+cell("rr","Reserve rule",gRR(a)+"%","Banks must hold back"):"");
+$("mtg").textContent=S.over?"Done":(S.q+1)+" of "+TERM;
+$("lvchip").textContent=LV().name+" level"+(toolsOn()?"":" · rate only");
+$("prog").innerHTML=Array.from({length:TERM},(_,i)=>`<i class="${i<S.q?"d":i===S.q&&!S.over?"c":""}"></i>`).join("");
+const t=a.pi-2;
+$("chartTitle").textContent=S.q===0?"Inflation is falling but still above 2%":t>1?"Prices are rising too fast":t<-0.7?"Inflation is now below the goal":a.u>5.5?"More people are out of work":Math.abs(t)<0.5&&a.u<5?"Both goals are close!":"Inflation is "+(t>0?"above":"below")+" the goal";
 }
 function news(){
-  if(S.over){$("brk").classList.remove("on");$("npic").innerHTML=PICS.quiet;$("nwhen").textContent="Term over";$("nh").textContent="Your term has ended";$("np").textContent="Start a new term to try again. The news will be different.";$("hint").style.display="none";return}
-  $("hint").style.display="";
-  const q=S.q,now=S.ev.find(v=>v.at===q),on=S.ev.find(v=>q>v.at&&q-v.at<Math.max((ALL[v.i].d||[]).length,(ALL[v.i].s||[]).length));
-  $("nwhen").textContent="News · "+lab(q);const rl=now?ALL[now.i].real:on?ALL[on.i].real:"";$("nreal").textContent=rl?"Based on real news from "+rl:"";$("nreal").style.display=rl?"":"none";
-  $("npic").innerHTML=PICS[now?ALL[now.i].pk:on?ALL[on.i].pk:"quiet"];
-  $("brk").classList.toggle("on",!!(now&&ALL[now.i].em));
-  if(now){$("nh").textContent=ALL[now.i].h;$("np").textContent=ALL[now.i].p}
-  else if(on){$("nh").textContent="Still happening: "+(/^[A-Z][A-Z]/.test(ALL[on.i].h)?ALL[on.i].h:ALL[on.i].h.charAt(0).toLowerCase()+ALL[on.i].h.slice(1));$("np").textContent="Its effects haven't worn off yet."}
-  else{$("nh").textContent=QUIET[q%QUIET.length];$("np").textContent=""}
-  const f=step(last().r,false,0,gRR(last()));
-  $("hint").textContent=`Your advisers say: if you ${toolsOn()?"change nothing":"leave the rate alone"}, next quarter inflation will be about ${f1(f.pi)} and unemployment about ${f1(f.u)}.`;
+if(S.over){$("brk").classList.remove("on");$("npic").innerHTML=PICS.quiet;$("nwhen").textContent="Term over";$("nh").textContent="Your term has ended";$("np").textContent="Start a new term to try again. The news will be different.";$("hint").style.display="none";return}
+$("hint").style.display="";
+const q=S.q,now=S.ev.find(v=>v.at===q),on=S.ev.find(v=>q>v.at&&q-v.at<Math.max((ALL[v.i].d||[]).length,(ALL[v.i].s||[]).length));
+$("nwhen").textContent="News · "+lab(q);const rl=now?ALL[now.i].real:on?ALL[on.i].real:"";$("nreal").textContent=rl?"Based on real news from "+rl:"";$("nreal").style.display=rl?"":"none";
+$("npic").innerHTML=PICS[now?ALL[now.i].pk:on?ALL[on.i].pk:"quiet"];
+$("brk").classList.toggle("on",!!(now&&ALL[now.i].em));
+if(now){$("nh").textContent=ALL[now.i].h;$("np").textContent=ALL[now.i].p}
+else if(on){$("nh").textContent="Still happening: "+(/^[A-Z][A-Z]/.test(ALL[on.i].h)?ALL[on.i].h:ALL[on.i].h.charAt(0).toLowerCase()+ALL[on.i].h.slice(1));$("np").textContent="Its effects haven't worn off yet."}
+else{$("nh").textContent=QUIET[q%QUIET.length];$("np").textContent=""}
+const f=step(last().r,false,0,gRR(last()));
+$("hint").textContent=`Your advisers say: if you ${toolsOn()?"change nothing":"leave the rate alone"}, next quarter inflation will be about ${f1(f.pi)} and unemployment about ${f1(f.u)}.`;
 }
 const svg=$("svg");
 function draw(){
-  const W=svg.clientWidth,H=svg.clientHeight;if(!W||!H)return;
-  const L=38,R=W<520?14:132,T=14,B=30;
-  const h=view(),mx=Math.max(8,Math.ceil(Math.max(...S.hist.map(x=>Math.max(x.pi,x.u,x.r)))+0.5));
-  const X=q=>L+(q+4)/(TERM+3)*(W-L-R),Y=v=>T+(1-Math.max(0,v)/mx)*(H-T-B);
-  let o=`<rect x="${L}" y="${Y(2.5)}" width="${W-L-R}" height="${Y(1.5)-Y(2.5)}" fill="var(--goal)" opacity=".35"/>`;
-  o+=`<rect x="${X(S.q-0.5)}" y="${T}" width="${Math.max(0,X(TERM-1)-X(S.q-0.5))}" height="${H-T-B}" fill="var(--soft)"/>`;
-  for(let v=0;v<=mx;v+=2)o+=`<line x1="${L}" x2="${W-R}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--rule)"/><text x="${L-6}" y="${Y(v)+5}" text-anchor="end">${v}%</text>`;
-  const tk=(W-L-R)/(TERM+3)<34?4:2;
-  for(let q=-4;q<TERM;q+=tk)o+=`<text x="${X(q)}" y="${H-8}" text-anchor="middle">${tk===4?Math.floor((Q0()+q)/4):"'"+String(Math.floor((Q0()+q)/4)).slice(-2)+" Q"+((Q0()+q)%4+1)}</text>`;
-  o+=`<line x1="${X(-0.5)}" x2="${X(-0.5)}" y1="${T}" y2="${H-B}" stroke="var(--mute)" stroke-dasharray="3 4"/>`;
-  const path=k=>h.map((x,i)=>(i?"L":"M")+X(x.q).toFixed(1)+" "+Y(x[k]).toFixed(1)).join("");
-  const stepP=h.map((x,i)=>(i?`H${X(x.q-0.5).toFixed(1)}V${Y(x.r).toFixed(1)}`:`M${X(x.q-0.5).toFixed(1)} ${Y(x.r).toFixed(1)}`)).join("")+`H${X(h[h.length-1].q+0.5).toFixed(1)}`;
-  o+=`<path d="${stepP}" fill="none" stroke="var(--ink)" stroke-width="3"/>`;
-  for(const[k,c]of[["u","var(--job)"],["pi","var(--infl)"]])o+=`<path d="${path(k)}" fill="none" stroke="${c}" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>`;
-  const a=h[h.length-1];
-  for(const[k,c]of[["u","var(--job)"],["pi","var(--infl)"]])o+=`<circle cx="${X(a.q)}" cy="${Y(a[k])}" r="6" fill="${c}" stroke="#fff" stroke-width="2"/>`;
-  if(W>=520){
-    const ls=[["Inflation "+f1(a.pi),a.pi,"var(--infl)"],["Unemployed "+f1(a.u),a.u,"var(--job)"],["Rate "+fx(a.r),a.r,"var(--ink)"]].map(x=>({t:x[0],y:Y(x[1]),c:x[2]})).sort((p,q)=>p.y-q.y);
-    for(let i=1;i<ls.length;i++)if(ls[i].y-ls[i-1].y<18)ls[i].y=ls[i-1].y+18;
-    for(const l of ls)o+=`<text x="${X(TERM-1)+10}" y="${l.y+5}" style="fill:${l.c};font-weight:600">${l.t}</text>`;
-  }
-  if(S.q<TERM-1&&W>=420)o+=`<text x="${(X(S.q)+X(TERM-1))/2}" y="${T+20}" text-anchor="middle">Your term ahead</text>`;
-  svg.innerHTML=o;
+const W=svg.clientWidth,H=svg.clientHeight;if(!W||!H)return;
+const L=38,R=W<520?14:132,T=14,B=30;
+const h=view(),mx=Math.max(8,Math.ceil(Math.max(...S.hist.map(x=>Math.max(x.pi,x.u,x.r)))+0.5));
+const X=q=>L+(q+4)/(TERM+3)*(W-L-R),Y=v=>T+(1-Math.max(0,v)/mx)*(H-T-B);
+let o=`<rect x="${L}" y="${Y(2.5)}" width="${W-L-R}" height="${Y(1.5)-Y(2.5)}" fill="var(--goal)" opacity=".35"/>`;
+o+=`<rect x="${X(S.q-0.5)}" y="${T}" width="${Math.max(0,X(TERM-1)-X(S.q-0.5))}" height="${H-T-B}" fill="var(--soft)"/>`;
+for(let v=0;v<=mx;v+=2)o+=`<line x1="${L}" x2="${W-R}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--rule)"/><text x="${L-6}" y="${Y(v)+5}" text-anchor="end">${v}%</text>`;
+const tk=(W-L-R)/(TERM+3)<34?4:2;
+for(let q=-4;q<TERM;q+=tk)o+=`<text x="${X(q)}" y="${H-8}" text-anchor="middle">${tk===4?Math.floor((Q0()+q)/4):"'"+String(Math.floor((Q0()+q)/4)).slice(-2)+" Q"+((Q0()+q)%4+1)}</text>`;
+o+=`<line x1="${X(-0.5)}" x2="${X(-0.5)}" y1="${T}" y2="${H-B}" stroke="var(--mute)" stroke-dasharray="3 4"/>`;
+const path=k=>h.map((x,i)=>(i?"L":"M")+X(x.q).toFixed(1)+" "+Y(x[k]).toFixed(1)).join("");
+const stepP=h.map((x,i)=>(i?`H${X(x.q-0.5).toFixed(1)}V${Y(x.r).toFixed(1)}`:`M${X(x.q-0.5).toFixed(1)} ${Y(x.r).toFixed(1)}`)).join("")+`H${X(h[h.length-1].q+0.5).toFixed(1)}`;
+o+=`<path d="${stepP}" fill="none" stroke="var(--ink)" stroke-width="3"/>`;
+for(const[k,c]of[["u","var(--job)"],["pi","var(--infl)"]])o+=`<path d="${path(k)}" fill="none" stroke="${c}" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>`;
+const a=h[h.length-1];
+for(const[k,c]of[["u","var(--job)"],["pi","var(--infl)"]])o+=`<circle cx="${X(a.q)}" cy="${Y(a[k])}" r="6" fill="${c}" stroke="#fff" stroke-width="2"/>`;
+if(W>=520){
+const ls=[["Inflation "+f1(a.pi),a.pi,"var(--infl)"],["Unemployed "+f1(a.u),a.u,"var(--job)"],["Rate "+fx(a.r),a.r,"var(--ink)"]].map(x=>({t:x[0],y:Y(x[1]),c:x[2]})).sort((p,q)=>p.y-q.y);
+for(let i=1;i<ls.length;i++)if(ls[i].y-ls[i-1].y<18)ls[i].y=ls[i-1].y+18;
+for(const l of ls)o+=`<text x="${X(TERM-1)+10}" y="${l.y+5}" style="fill:${l.c};font-weight:600">${l.t}</text>`;
+}
+if(S.q<TERM-1&&W>=420)o+=`<text x="${(X(S.q)+X(TERM-1))/2}" y="${T+20}" text-anchor="middle">Your term ahead</text>`;
+svg.innerHTML=o;
 }
 const ro=new ResizeObserver(draw);ro.observe(svg);
 function lever(){
-  $("dpic").classList.toggle("on",showD||busy);
-  const r=last().r,lo=Math.max(0,r-MAXMOVE),hi=Math.min(10,r+MAXMOVE),sl=$("rate");
-  pick=Math.min(hi,Math.max(lo,pick));
-  sl.min=lo;sl.max=hi;sl.value=pick;sl.disabled=S.over||busy;
-  $("lo").textContent=fx(lo);$("hi").textContent=fx(hi);
-  $("nowRate").textContent="Right now it's "+fx(r)+". You can move it up to 1 point.";
-  $("big").textContent=fx(pick);
-  const m=pick-r;
-  $("chg").textContent=busy?"":m===0?"No change":(m>0?"Raise by ":"Cut by ")+Math.abs(m).toFixed(2);
-  $("chg").style.color=m>0?"var(--infl)":m<0?"var(--job)":"var(--mute)";
-  const off=S.over||busy;$("go").disabled=off;$("minus").disabled=off;$("plus").disabled=off;
-  const tl=toolsOn(),L0=last();
-  $("tools").style.display=tl?"":"none";
-  const parts=[m===0?"keep the rate at "+fx(pick):(m>0?"raise":"cut")+" to "+fx(pick)];
-  if(tl){
-    const rr0=gRR(L0),lo2=Math.max(0,rr0-RRMOVE),hi2=Math.min(20,rr0+RRMOVE);
-    pickRR=Math.min(hi2,Math.max(lo2,pickRR));
-    $("bonds").innerHTML=[-300,-100,0,100,300].map(v=>`<button data-b="${v}" aria-pressed="${pickB===v}" ${off||gB(L0)+v<1000||gB(L0)+v>9000?"disabled":""}>${v===0?"None":(v>0?"Buy":"Sell")+"<br>"+money(v)}</button>`).join("");
-    $("rrv").textContent=pickRR+"%";
-    $("rrn").textContent=pickRR===rr0?"No change (can move "+RRMOVE+" points)":(pickRR>rr0?"Raise":"Lower")+" from "+rr0+"%";
-    $("rrm").disabled=off||pickRR<=lo2;$("rrp").disabled=off||pickRR>=hi2;
-    if(pickB)parts.push((pickB>0?"buy ":"sell ")+money(pickB)+" of bonds");
-    if(pickRR!==rr0)parts.push("reserve rule "+pickRR+"%");
-  }
-  $("go").textContent=S.over?"Term complete":busy?"Announced!":"Announce: "+parts.join(", ");
+$("dpic").classList.toggle("on",showD||busy);
+const r=last().r,lo=Math.max(0,r-MAXMOVE),hi=Math.min(10,r+MAXMOVE),sl=$("rate");
+pick=Math.min(hi,Math.max(lo,pick));
+sl.min=lo;sl.max=hi;sl.value=pick;sl.disabled=S.over||busy;
+$("lo").textContent=fx(lo);$("hi").textContent=fx(hi);
+$("nowRate").textContent="Right now it's "+fx(r)+". You can move it up to 1 point.";
+$("big").textContent=fx(pick);
+const m=pick-r;
+$("chg").textContent=busy?"":m===0?"No change":(m>0?"Raise by ":"Cut by ")+Math.abs(m).toFixed(2);
+$("chg").style.color=m>0?"var(--infl)":m<0?"var(--job)":"var(--mute)";
+const off=S.over||busy;$("go").disabled=off;$("minus").disabled=off;$("plus").disabled=off;
+const tl=toolsOn(),L0=last();
+$("tools").style.display=tl?"":"none";
+const parts=[m===0?"keep the rate at "+fx(pick):(m>0?"raise":"cut")+" to "+fx(pick)];
+if(tl){
+const rr0=gRR(L0),lo2=Math.max(0,rr0-RRMOVE),hi2=Math.min(20,rr0+RRMOVE);
+pickRR=Math.min(hi2,Math.max(lo2,pickRR));
+$("bonds").innerHTML=[-300,-100,0,100,300].map(v=>`<button data-b="${v}" aria-pressed="${pickB===v}" ${off||gB(L0)+v<1000||gB(L0)+v>9000?"disabled":""}>${v===0?"None":(v>0?"Buy":"Sell")+"<br>"+money(v)}</button>`).join("");
+$("rrv").textContent=pickRR+"%";
+$("rrn").textContent=pickRR===rr0?"No change (can move "+RRMOVE+" points)":(pickRR>rr0?"Raise":"Lower")+" from "+rr0+"%";
+$("rrm").disabled=off||pickRR<=lo2;$("rrp").disabled=off||pickRR>=hi2;
+if(pickB)parts.push((pickB>0?"buy ":"sell ")+money(pickB)+" of bonds");
+if(pickRR!==rr0)parts.push("reserve rule "+pickRR+"%");
+}
+$("go").textContent=S.over?"Term complete":busy?"Announced!":"Announce: "+parts.join(", ");
 }
 function logT(){
-  $("logEmpty").style.display=S.log.length?"none":"block";
-  const dn=m=>m===0?"Hold":(m>0?"Raise ":"Cut ")+Math.abs(m).toFixed(2);
-  $("log").innerHTML=S.log.slice().reverse().map(x=>`<tr><td data-l="Quarter">${lab(x.q)}</td><td data-l="Decision">${dn(x.m)}${x.bm?" · "+(x.bm>0?"Buy ":"Sell ")+money(x.bm)+" bonds":""}${x.drr?" · Reserve rule "+x.rr+"%":""}</td><td class="n" data-l="Rate">${fx(x.r)}</td><td class="n" data-l="Inflation">${f1(x.pi)}</td><td class="n" data-l="Unemployment">${f1(x.u)}</td><td data-l="Headline">${x.h}</td></tr>`).join("");
+$("logEmpty").style.display=S.log.length?"none":"block";
+const dn=m=>m===0?"Hold":(m>0?"Raise ":"Cut ")+Math.abs(m).toFixed(2);
+$("log").innerHTML=S.log.slice().reverse().map(x=>`<tr><td data-l="Quarter">${lab(x.q)}</td><td data-l="Decision">${dn(x.m)}${x.bm?" · "+(x.bm>0?"Buy ":"Sell ")+money(x.bm)+" bonds":""}${x.drr?" · Reserve rule "+x.rr+"%":""}</td><td class="n" data-l="Rate">${fx(x.r)}</td><td class="n" data-l="Inflation">${f1(x.pi)}</td><td class="n" data-l="Unemployment">${f1(x.u)}</td><td data-l="Headline">${x.h}</td></tr>`).join("");
 }
 function buildScene(){
-  const win=(x,y)=>`<rect class="win" x="${x}" y="${y}" width="12" height="17" rx="1"/>`;
-  let w="";for(const bx of [424,708])for(let r=0;r<2;r++)for(let c=0;c<4;c++)w+=win(bx+c*18,84+r*30);
-  const tree=(x,s)=>`<g transform="translate(${x} 150) scale(${s})"><rect x="-3" y="-18" width="6" height="18" fill="#7a5a32"/><circle cy="-30" r="18" fill="#2f9e5b"/><circle cx="-10" cy="-22" r="12" fill="#38b26a"/><circle cx="10" cy="-24" r="12" fill="#2a8a50"/></g>`;
-  const cloud=(y,s,d,dl)=>`<g class="cloud" style="animation-duration:${d}s;animation-delay:-${dl}s"><g transform="translate(0 ${y}) scale(${s})"><ellipse cx="0" cy="0" rx="34" ry="14" fill="#fff"/><ellipse cx="-18" cy="4" rx="22" ry="11" fill="#fff"/><ellipse cx="20" cy="4" rx="24" ry="11" fill="#f2f8ff"/><ellipse cx="4" cy="-9" rx="18" ry="12" fill="#fff"/></g></g>`;
-  const walker=(c,d,dl,rev)=>`<g class="walk${rev?" rev":""}" style="animation-duration:${d}s;animation-delay:-${dl}s"><g class="step"><circle cy="-22" r="4" fill="#e0b48a"/><rect x="-4" y="-18" width="8" height="12" rx="3" fill="${c}"/><rect x="-3" y="-7" width="2.5" height="8" fill="#14213d"/><rect x="0.5" y="-7" width="2.5" height="8" fill="#14213d"/></g></g>`;
-  $("scene").innerHTML=`<svg id="scsvg" viewBox="0 0 1200 180" preserveAspectRatio="xMidYMax slice" role="img" aria-label="The Federal Reserve building on a sunny day">
+const win=(x,y)=>`<rect class="win" x="${x}" y="${y}" width="12" height="17" rx="1"/>`;
+let w="";for(const bx of [424,708])for(let r=0;r<2;r++)for(let c=0;c<4;c++)w+=win(bx+c*18,84+r*30);
+const tree=(x,s)=>`<g transform="translate(${x} 150) scale(${s})"><rect x="-3" y="-18" width="6" height="18" fill="#7a5a32"/><circle cy="-30" r="18" fill="#2f9e5b"/><circle cx="-10" cy="-22" r="12" fill="#38b26a"/><circle cx="10" cy="-24" r="12" fill="#2a8a50"/></g>`;
+const cloud=(y,s,d,dl)=>`<g class="cloud" style="animation-duration:${d}s;animation-delay:-${dl}s"><g transform="translate(0 ${y}) scale(${s})"><ellipse cx="0" cy="0" rx="34" ry="14" fill="#fff"/><ellipse cx="-18" cy="4" rx="22" ry="11" fill="#fff"/><ellipse cx="20" cy="4" rx="24" ry="11" fill="#f2f8ff"/><ellipse cx="4" cy="-9" rx="18" ry="12" fill="#fff"/></g></g>`;
+const walker=(c,d,dl,rev)=>`<g class="walk${rev?" rev":""}" style="animation-duration:${d}s;animation-delay:-${dl}s"><g class="step"><circle cy="-22" r="4" fill="#e0b48a"/><rect x="-4" y="-18" width="8" height="12" rx="3" fill="${c}"/><rect x="-3" y="-7" width="2.5" height="8" fill="#14213d"/><rect x="0.5" y="-7" width="2.5" height="8" fill="#14213d"/></g></g>`;
+$("scene").innerHTML=`<svg id="scsvg" viewBox="0 0 1200 180" preserveAspectRatio="xMidYMax slice" role="img" aria-label="The Federal Reserve building on a sunny day">
   <defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a9d4ff"/><stop offset="1" stop-color="#e8f4ff"/></linearGradient>
   <linearGradient id="marble" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#dfe3ec"/></linearGradient></defs>
   <rect x="-3000" width="7200" height="180" fill="url(#sky)"/>
@@ -727,12 +731,12 @@ function buildScene(){
 }
 let bubT;
 function sceneAnnounce(m,bm,drr){
-  const t=$("sbt"),b=$("sbub"),sc=$("scene");if(!t)return;
-  t.textContent=m>0?"Rates go up!":m<0?"Rates come down!":bm>0?"We're buying bonds!":bm<0?"We're selling bonds!":drr>0?"Reserves go up!":drr<0?"Reserves come down!":"Rates stay put";
-  const net=m!==0?m:-0.0035*(bm||0)+0.12*(drr||0);
-  t.setAttribute("fill",net>0?"#dc2f45":net<0?"#e8790c":"#1756c9");
-  b.classList.remove("on");void b.getBoundingClientRect();b.classList.add("on");sc.classList.add("lit");
-  clearTimeout(bubT);bubT=setTimeout(()=>{b.classList.remove("on");sc.classList.remove("lit")},4200);
+const t=$("sbt"),b=$("sbub"),sc=$("scene");if(!t)return;
+t.textContent=m>0?"Rates go up!":m<0?"Rates come down!":bm>0?"We're buying bonds!":bm<0?"We're selling bonds!":drr>0?"Reserves go up!":drr<0?"Reserves come down!":"Rates stay put";
+const net=m!==0?m:-0.0035*(bm||0)+0.12*(drr||0);
+t.setAttribute("fill",net>0?"#dc2f45":net<0?"#e8790c":"#1756c9");
+b.classList.remove("on");void b.getBoundingClientRect();b.classList.add("on");sc.classList.add("lit");
+clearTimeout(bubT);bubT=setTimeout(()=>{b.classList.remove("on");sc.classList.remove("lit")},4200);
 }
 buildScene();
 const scRO=new ResizeObserver(()=>{const e=$("scene"),v=$("scsvg");if(e&&v&&e.clientHeight)v.setAttribute("preserveAspectRatio",e.clientWidth/e.clientHeight>1200/180?"xMidYMax meet":"xMidYMax slice")});
@@ -751,10 +755,10 @@ let open="";
 $("stats").addEventListener("click",e=>{const b=e.target.closest(".q");if(!b)return;const k=b.dataset.i,ex=$("explain");open=open===k?"":k;ex.classList.toggle("on",!!open);if(open)ex.innerHTML=`<b>${INFO[k][0]}</b>${INFO[k][1]}`});
 let lvPick=lvl,tPick=tset;
 function lvUI(){
-  $("lv").innerHTML=Object.entries(LEVELS).map(([k,v])=>`<button data-l="${k}" aria-pressed="${lvPick===k}">${v.name}<small>${v.note}</small></button>`).join("");
-  $("tset").innerHTML=[["rate","Interest rate only","The simplest way to play"],["all","All three tools","Interest rate, Treasury bonds and the reserve rule"]].map(([k,n,t])=>`<button data-t="${k}" aria-pressed="${tPick===k}">${n}<small>${t}</small></button>`).join("");
-  const mid=S&&S.log.length&&!S.over,chg=lvPick!==S.lvl||tPick!==(S.tools||tset);
-  $("startBtn").textContent=mid&&chg?"Start a new term with these choices":mid?"Back to my term":"Start my term";
+$("lv").innerHTML=Object.entries(LEVELS).map(([k,v])=>`<button data-l="${k}" aria-pressed="${lvPick===k}">${v.name}<small>${v.note}</small></button>`).join("");
+$("tset").innerHTML=[["rate","Interest rate only","The simplest way to play"],["all","All three tools","Interest rate, Treasury bonds and the reserve rule"]].map(([k,n,t])=>`<button data-t="${k}" aria-pressed="${tPick===k}">${n}<small>${t}</small></button>`).join("");
+const mid=S&&S.log.length&&!S.over,chg=lvPick!==S.lvl||tPick!==(S.tools||tset);
+$("startBtn").textContent=mid&&chg?"Start a new term with these choices":mid?"Back to my term":"Start my term";
 }
 $("lv").addEventListener("click",e=>{const b=e.target.closest("button");if(b){lvPick=b.dataset.l;lvUI()}});
 $("tset").addEventListener("click",e=>{const b=e.target.closest("button");if(b){tPick=b.dataset.t;lvUI()}});
@@ -769,26 +773,24 @@ $("toolsClose").addEventListener("click",hideTools);
 $("toolsBox").addEventListener("click",ev=>{if(ev.target.id==="toolsBox")hideTools()});
 document.addEventListener("keydown",ev=>{if(ev.key==="Escape"&&$("toolsBox").classList.contains("on"))hideTools()});
 $("startBtn").addEventListener("click",()=>{$("howTo").classList.remove("on");if(lvPick!==(S.lvl||"medium")||tPick!==(S.tools||tset)){lvl=lvPick;tset=tPick;try{localStorage.setItem("fedLevel",lvl);localStorage.setItem("fedTools",tset)}catch(e){}restart()}});
-const restart=()=>{if(busy)return;anim=null;showD=false;busy=false;$("explain").classList.remove("on");open="";fresh();pick=last().r;pickB=0;pickRR=gRR(last());$("after").textContent="";$("over").classList.remove("on");render()};
+const restart=()=>{if(busy)return;anim=null;showD=false;busy=false;$("explain").classList.remove("on");open="";fresh();pick=last().r;pickB=0;pickRR=gRR(last());$("after").textContent="";$("over").classList.remove("on");render();seal()};
 $("restart").addEventListener("click",restart);
 $("again").addEventListener("click",restart);
-function start(d){if(d&&d.hist&&d.log){S=d;S.ev=(S.ev||[]).filter(v=>ALL[v.i]);S.over=!!d.over||S.q>=TERM}else{fresh();showHow()}pick=last().r;pickB=0;pickRR=gRR(last());render()}
-// Newer real-news stories live in news.json next to the game (on the website). If it can't be loaded, the built-in stories are used.
+function start(d){if(d&&d.hist&&d.log){S=d;S.ev=(S.ev||[]).filter(v=>ALL[v.i]);S.over=!!d.over||S.q>=TERM}else{fresh();showHow()}pick=last().r;pickB=0;pickRR=gRR(last());render();seal()}
 function addStories(list){
-  const num=a=>Array.isArray(a)?a.slice(0,4).map(x=>Math.max(-1.5,Math.min(1.5,+x||0))):[];
-  const have=new Set(ALL.map(e=>e.h));let n=0;
-  for(const x of list||[]){
-    if(!x||typeof x.h!=="string"||typeof x.p!=="string"||mNum(x.m)==null||have.has(x.h))continue;
-    ALL.push({h:x.h.slice(0,90),p:x.p.slice(0,240),d:num(x.d),s:num(x.s),pk:PICS[x.pk]?x.pk:"quiet",m:x.m,real:mLab(x.m)});have.add(x.h);n++}
-  return n}
+const num=a=>Array.isArray(a)?a.slice(0,4).map(x=>Math.max(-1.5,Math.min(1.5,+x||0))):[];
+const have=new Set(ALL.map(e=>e.h));let n=0;
+for(const x of list||[]){
+if(!x||typeof x.h!=="string"||typeof x.p!=="string"||mNum(x.m)==null||have.has(x.h))continue;
+ALL.push({h:x.h.slice(0,90),p:x.p.slice(0,240),d:num(x.d),s:num(x.s),pk:PICS[x.pk]?x.pk:"quiet",m:x.m,real:mLab(x.m)});have.add(x.h);n++}
+return n}
 fetch("news.json",{cache:"no-cache"}).then(r=>r.ok?r.json():null).then(j=>{
-  if(!j||!addStories(j.stories))return;
-  if(S&&S.q===0&&!S.over&&!busy){pickEvents();render()}
+if(!j||!addStories(j.stories))return;
+if(S&&S.q===0&&!S.over&&!busy){pickEvents();render()}
 }).catch(()=>{});
-// Discourage opening the browser's developer tools while playing (a deterrent only: the browser menu can still open them).
 document.addEventListener("keydown",ev=>{
-  const k=ev.code,mod=ev.ctrlKey||ev.metaKey;
-  if(k==="F12"||(mod&&ev.shiftKey&&["KeyI","KeyJ","KeyC"].includes(k))||(ev.metaKey&&ev.altKey&&["KeyI","KeyJ","KeyC","KeyU"].includes(k))||(ev.ctrlKey&&k==="KeyU")){ev.preventDefault();ev.stopPropagation()}
+const k=ev.code,mod=ev.ctrlKey||ev.metaKey;
+if(k==="F12"||(mod&&ev.shiftKey&&["KeyI","KeyJ","KeyC"].includes(k))||(ev.metaKey&&ev.altKey&&["KeyI","KeyJ","KeyC","KeyU"].includes(k))||(ev.ctrlKey&&k==="KeyU")){ev.preventDefault();ev.stopPropagation()}
 },true);
 document.addEventListener("contextmenu",ev=>ev.preventDefault());
 window.claude?.hot?.snapshot?.(()=>S);
