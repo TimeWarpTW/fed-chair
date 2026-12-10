@@ -114,6 +114,7 @@ main{max-width:1240px;margin:0 auto;padding:18px max(3vw,16px) 40px;display:grid
 .bb button{font-size:14px;min-height:50px;padding:4px 2px;line-height:1.2}
 .bb button[aria-pressed=true]{background:var(--band);border-color:var(--band);color:#fff}
 .bb button:disabled{opacity:.4;cursor:default}
+.bstat{font-size:14px;line-height:1.35;background:#eef1f7;color:#3a4560;border-radius:10px;padding:8px 12px;margin:0 0 8px}.bstat.open{background:#dff5e8;color:#0d6b40}
 .rrv{flex:1;text-align:center}.rrv b{display:block;font-size:30px;line-height:1.1;color:#8a5a00}.rrv small{font-size:13px;color:var(--mute)}
 .tip{display:none;background:#fff8d6;border-radius:10px;padding:8px 12px;font-size:14px;margin-bottom:6px}.tip.on{display:block}
 .lever h3{margin:0 0 4px;font-size:18px}
@@ -218,7 +219,8 @@ td.n,th.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
       <div class="ends"><span id="lo"></span><span id="hi"></span></div>
       <div class="tools" id="tools">
         <h3>Buy or sell Treasury bonds <button class="q" data-t="tipB" aria-label="What does buying or selling bonds do?">?</button></h3>
-        <div class="tip" id="tipB">When the Fed <b>buys</b> bonds from banks, it pays with new money. Banks have more to lend and long-term rates like mortgages fall, which helps jobs but can lift prices. <b>Selling</b> bonds does the opposite. It's the main tool when the interest rate is already at 0%.</div>
+        <div class="tip" id="tipB">When the Fed <b>buys</b> bonds from banks, it pays with new money. Banks have more to lend and long-term rates like mortgages fall, which helps jobs but can lift prices. <b>Selling</b> bonds does the opposite. The real Fed saves big bond moves for special times, so here buying only unlocks in a crisis and selling only during a big rate-hike cycle.</div>
+        <div class="bstat" id="bstat"></div>
         <div class="bb" id="bonds"></div>
         <h3>Reserve requirement <button class="q" data-t="tipR" aria-label="What is the reserve requirement?">?</button></h3>
         <div class="tip" id="tipR">The share of deposits banks must keep instead of lending out. <b>Raising</b> it means fewer loans, so spending slows fast. <b>Lowering</b> it frees up loans. It's a blunt tool: every change jolts banks, so the real Fed rarely touches it.</div>
@@ -242,7 +244,7 @@ td.n,th.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
   <p>Every tool works the same basic way. <b>Tighter</b> money slows spending, which brings inflation down but costs jobs. <b>Easier</b> money speeds up spending, which creates jobs but can push prices up.</p>
 
   <h3>1. Buying and selling Treasury bonds</h3>
-  <p>This is called <b>open market operations</b>, and it's the Fed's most-used tool.</p>
+  <p>This is called <b>open market operations</b>. The Fed trades small amounts of bonds all the time to keep its interest rate on target. But <b>big</b> bond moves are saved for special times: large purchases (called <b>quantitative easing</b>) in severe downturns, like 2008 and 2020, and large sales (<b>quantitative tightening</b>) during major rate-hike cycles, like 2022. <b>In the game,</b> buying unlocks only in a crisis and selling only during a big rate-hike cycle.</p>
   <h4>Buying bonds (easier money)</h4>
   <div class="ch"><span>Fed buys bonds from banks</span><i>→</i><span>Banks get new money to lend</span><i>→</i><span>Loan and mortgage rates fall</span><i>→</i><span>People and businesses borrow and spend more</span><i>→</i><span class="up">Inflation goes up</span><i>→</i><span class="dn">Unemployment goes down</span></div>
   <h4>Selling bonds (tighter money)</h4>
@@ -283,7 +285,7 @@ td.n,th.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
     <li>At each meeting, read the news, then move the <b>interest rate</b> up or down by up to 1 point.</li>
     <li><b>Raise</b> the rate to cool prices (but fewer jobs). <b>Lower</b> it to create jobs (but prices may rise).</li>
     <li>Changes take a few meetings to work. Plan ahead!</li>
-    <li>Choose <b>All three tools</b> below to also use <b>buying or selling Treasury bonds</b> and the <b>reserve requirement</b> for banks. Or keep it simple with the <b>interest rate only</b>.</li>
+    <li>Choose <b>All three tools</b> below to also use <b>buying or selling Treasury bonds</b> and the <b>reserve requirement</b> for banks. Like the real Fed, bond buying only unlocks in a crisis, and bond selling only during a big rate-hike cycle. Or keep it simple with the <b>interest rate only</b>.</li>
   </ol>
   <p>Stay close to both goals and you'll be reappointed. <button class="linkb" id="toolsLink">How do the Fed's tools affect inflation and jobs?</button></p>
   <b>Choose your tools</b>
@@ -505,7 +507,7 @@ function decide(){
 if(S.over||busy)return;
 guardCheck();
 if(S.over)return;
-const prev=last(),m=pick-prev.r,bm=toolsOn()?pickB:0,rrN=toolsOn()?pickRR:gRR(prev),drr=rrN-gRR(prev);
+const bwD=bondWin(),prev=last(),m=pick-prev.r,bm=toolsOn()&&((pickB>0&&bwD.buy)||(pickB<0&&bwD.sell))?pickB:0,rrN=toolsOn()?pickRR:gRR(prev),drr=rrN-gRR(prev);
 const row=step(pick,true,bm,rrN);
 busy=true;showD=true;S.hist.push(row);$("dpic").innerHTML=decPic(m,bm,drr);sceneAnnounce(m,bm,drr);
 anim={prev,row,m,bm,drr,p:0,t0:0,tk:-1};
@@ -663,6 +665,15 @@ if(S.q<TERM-1&&W>=420)o+=`<text x="${(X(S.q)+X(TERM-1))/2}" y="${T+20}" text-anc
 svg.innerHTML=o;
 }
 const ro=new ResizeObserver(draw);ro.observe(svg);
+function bondWin(){
+const L=last(),h=S.hist,q=S.q;
+const em=S.ev.find(v=>{const e=ALL[v.i],k=q-v.at;return e.em&&k>=0&&k<Math.max((e.d||[]).length,(e.s||[]).length)});
+const dShock=shocks(q).d,highU=L.u>=NATU+1.5;
+let hikes=Math.max(0,pick-L.r);for(let i=h.length-1;i>Math.max(0,h.length-4);i--)hikes+=Math.max(0,h[i].r-h[i-1].r);
+const buy=!!em||dShock<=-0.9||highU,sell=hikes>=0.999;
+const why=em?"a national emergency":dShock<=-0.9?"a severe drop in spending":highU?"unemployment above "+f1(NATU+1.5):"";
+return{buy,sell,why,hikes}
+}
 function lever(){
 $("dpic").classList.toggle("on",showD||busy);
 const r=last().r,lo=Math.max(0,r-MAXMOVE),hi=Math.min(10,r+MAXMOVE),sl=$("rate");
@@ -681,7 +692,11 @@ const parts=[m===0?"keep the rate at "+fx(pick):(m>0?"raise":"cut")+" to "+fx(pi
 if(tl){
 const rr0=gRR(L0),lo2=Math.max(0,rr0-RRMOVE),hi2=Math.min(20,rr0+RRMOVE);
 pickRR=Math.min(hi2,Math.max(lo2,pickRR));
-$("bonds").innerHTML=[-300,-100,0,100,300].map(v=>`<button data-b="${v}" aria-pressed="${pickB===v}" ${off||gB(L0)+v<1000||gB(L0)+v>9000?"disabled":""}>${v===0?"None":(v>0?"Buy":"Sell")+"<br>"+money(v)}</button>`).join("");
+const bw=bondWin();
+if((pickB>0&&!bw.buy)||(pickB<0&&!bw.sell))pickB=0;
+$("bonds").innerHTML=[-300,-100,0,100,300].map(v=>`<button data-b="${v}" aria-pressed="${pickB===v}" ${off||gB(L0)+v<1000||gB(L0)+v>9000||(v>0&&!bw.buy)||(v<0&&!bw.sell)?"disabled":""}>${v===0?"None":(v>0?"Buy":"Sell")+"<br>"+money(v)}</button>`).join("");
+$("bstat").className="bstat"+(bw.buy||bw.sell?" open":"");
+$("bstat").innerHTML=bw.buy&&bw.sell?`<b>Unlocked:</b> ${bw.why} and a big rate-hike cycle. You can buy or sell bonds.`:bw.buy?`<b>Buying unlocked:</b> ${bw.why}. The Fed buys bonds to pump money into a struggling economy.`:bw.sell?`<b>Selling unlocked:</b> you're in a big rate-hike cycle (up ${bw.hikes.toFixed(2)} points over 4 meetings). Selling bonds helps pull money out.`:`<b>Locked for now.</b> The Fed saves this tool. <b>Buying</b> unlocks in a crisis: a national emergency, a big drop in spending, or unemployment above ${f1(NATU+1.5)}. <b>Selling</b> unlocks in a big rate-hike cycle: raising rates 1 point or more over 4 meetings${bw.hikes>0?` (you're at ${bw.hikes.toFixed(2)})`:""}.`;
 $("rrv").textContent=pickRR+"%";
 $("rrn").textContent=pickRR===rr0?"No change (can move "+RRMOVE+" points)":(pickRR>rr0?"Raise":"Lower")+" from "+rr0+"%";
 $("rrm").disabled=off||pickRR<=lo2;$("rrp").disabled=off||pickRR>=hi2;
