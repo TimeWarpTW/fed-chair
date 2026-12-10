@@ -785,6 +785,12 @@ fetch("news.json",{cache:"no-cache"}).then(r=>r.ok?r.json():null).then(j=>{
   if(!j||!addStories(j.stories))return;
   if(S&&S.q===0&&!S.over&&!busy){pickEvents();render()}
 }).catch(()=>{});
+// Discourage opening the browser's developer tools while playing (a deterrent only: the browser menu can still open them).
+document.addEventListener("keydown",ev=>{
+  const k=ev.code,mod=ev.ctrlKey||ev.metaKey;
+  if(k==="F12"||(mod&&ev.shiftKey&&["KeyI","KeyJ","KeyC"].includes(k))||(ev.metaKey&&ev.altKey&&["KeyI","KeyJ","KeyC","KeyU"].includes(k))||(ev.ctrlKey&&k==="KeyU")){ev.preventDefault();ev.stopPropagation()}
+},true);
+document.addEventListener("contextmenu",ev=>ev.preventDefault());
 window.claude?.hot?.snapshot?.(()=>S);
 window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data??{});
 }
