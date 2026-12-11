@@ -220,11 +220,11 @@ td.n,th.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
       <div class="ends"><span id="lo"></span><span id="hi"></span></div>
       <div class="tools" id="tools">
         <h3>Buy or sell Treasury bonds <button class="q" data-t="tipB" aria-label="What does buying or selling bonds do?">?</button></h3>
-        <div class="tip" id="tipB">When the Fed <b>buys</b> bonds from banks, it pays with new money. Banks have more to lend and long-term rates like mortgages fall, which helps jobs but can lift prices. <b>Selling</b> bonds does the opposite. The real Fed saves big bond moves for special times, so here buying only unlocks in a crisis and selling only during a big rate-hike cycle.</div>
+        <div class="tip" id="tipB">When the Fed <b>buys</b> bonds from banks, it pays with new money. Banks have more to lend and long-term rates like mortgages fall, which helps jobs but can lift prices. <b>Selling</b> bonds does the opposite. <b>Why only in special times?</b> Today the Fed steers its interest rate another way, so it saves big bond moves for when the rate alone isn't enough: buying when the rate is already near 0% in a crisis (2008, 2020), selling during a big rate-hike cycle (2022). That's why buying only unlocks in a crisis and selling only during a big rate-hike cycle. <button class="linkb" data-why="1">Read more</button></div>
         <div class="bstat" id="bstat"></div>
         <div class="bb" id="bonds"></div>
         <div id="rrsec">
-        <div class="rrwarn"><b>Heads up: the real Fed doesn't use this tool anymore.</b> It cut the reserve requirement to <b>0%</b> in March 2020 and hasn't changed it since. It's here so you can see how it used to work; the game starts it at 10%, like before 2020.</div>
+        <div class="rrwarn"><b>Heads up: the real Fed doesn't use this tool anymore.</b> Banks now hold far more reserves than any rule would require, so the rule stopped making a difference, and in March 2020 the Fed cut it to <b>0%</b>, where it has stayed. It's here so you can see how it used to work; the game starts it at 10%, like before 2020. <button class="linkb" data-why="1">Read more</button></div>
         <h3>Reserve requirement <button class="q" data-t="tipR" aria-label="What is the reserve requirement?">?</button></h3>
         <div class="tip" id="tipR">The share of deposits banks must keep instead of lending out. <b>Raising</b> it means fewer loans, so spending slows fast. <b>Lowering</b> it frees up loans. It's a blunt tool: every change jolts banks, so the real Fed rarely touches it.</div>
         <div class="row"><button class="pm" id="rrm" aria-label="Lower reserve requirement by 1 point">−</button><div class="rrv"><b id="rrv">10%</b><small id="rrn"></small></div><button class="pm" id="rrp" aria-label="Raise reserve requirement by 1 point">+</button></div>
@@ -247,8 +247,12 @@ td.n,th.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
   <p>The Fed can't set prices or hire workers. It changes how much <b>money banks have to lend</b> and how <b>expensive borrowing</b> is. That changes how much people and businesses spend, and spending drives both <b>jobs</b> and <b>prices</b>.</p>
   <p>Every tool works the same basic way. <b>Tighter</b> money slows spending, which brings inflation down but costs jobs. <b>Easier</b> money speeds up spending, which creates jobs but can push prices up.</p>
 
+  <h3>Why the Fed's toolbox changed</h3>
+  <p>The Fed used to steer its interest rate by trading a <b>little</b> bit of bonds every day, and by making banks keep a set share of deposits on hand. Since the 2008 financial crisis, banks hold <b>far more</b> reserves than they need. So today the Fed steers its rate mainly by setting the <b>interest it pays banks</b> on the money they keep at the Fed. That changed two tools:</p>
+  <p><b>Treasury bonds are now an emergency tool.</b> Once the interest rate is already near 0%, the Fed can't cut it any further. In a severe crisis it buys huge amounts of bonds (called <b>quantitative easing</b>) to push down long-term rates like mortgages, as it did in 2008 and 2020. Later, during a big rate-hike cycle, it sells or lets those bonds run off (<b>quantitative tightening</b>), as it did starting in 2022. Big bond moves also take years to undo, so the Fed saves them for when the interest rate alone isn't enough. <b>That's why in this game bond buying only unlocks in a crisis, and selling only during a big rate-hike cycle.</b></p>
+  <p><b>The reserve requirement was dropped.</b> With banks already holding plenty of reserves, the rule stopped making a difference, so in March 2020 the Fed cut it to <b>0%</b>, where it has stayed. It no longer affects inflation or jobs. <b>In this game it's still an option:</b> choose <b>Add the reserve rule</b> on the start screen to see how it used to work.</p>
   <h3>1. Buying and selling Treasury bonds</h3>
-  <p>This is called <b>open market operations</b>. The Fed trades small amounts of bonds all the time to keep its interest rate on target. But <b>big</b> bond moves are saved for special times: large purchases (called <b>quantitative easing</b>) in severe downturns, like 2008 and 2020, and large sales (<b>quantitative tightening</b>) during major rate-hike cycles, like 2022. <b>In the game,</b> buying unlocks only in a crisis and selling only during a big rate-hike cycle.</p>
+  <p>This is called <b>open market operations</b>. Today the Fed only makes <b>big</b> bond moves in special times: large purchases in severe downturns, and large sales during major rate-hike cycles. <b>In the game,</b> buying unlocks only in a crisis and selling only during a big rate-hike cycle.</p>
   <h4>Buying bonds (easier money)</h4>
   <div class="ch"><span>Fed buys bonds from banks</span><i>→</i><span>Banks get new money to lend</span><i>→</i><span>Loan and mortgage rates fall</span><i>→</i><span>People and businesses borrow and spend more</span><i>→</i><span class="up">Inflation goes up</span><i>→</i><span class="dn">Unemployment goes down</span></div>
   <h4>Selling bonds (tighter money)</h4>
@@ -268,7 +272,7 @@ td.n,th.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
   <div class="ch"><span>Banks must hold back more of each deposit</span><i>→</i><span>Less money to lend</span><i>→</i><span>Fewer loans, less spending</span><i>→</i><span class="dn">Inflation goes down</span><i>→</i><span class="up">Unemployment goes up</span></div>
   <h4>Lowering it (easier money)</h4>
   <div class="ch"><span>Banks can lend more of each deposit</span><i>→</i><span>More loans</span><i>→</i><span>More spending</span><i>→</i><span class="up">Inflation goes up</span><i>→</i><span class="dn">Unemployment goes down</span></div>
-  <p class="note"><b>The Fed doesn't use this tool anymore.</b> It was very strong and hard to fine-tune, so the Fed rarely changed it, and in March 2020 it cut the requirement to 0%, where it has stayed. In the game it's optional: choose <b>Add the reserve rule</b> on the start screen to try it and see how it used to work.</p>
+  <p class="note"><b>The Fed doesn't use this tool anymore.</b> Banks now hold far more reserves than any rule would require, so in March 2020 the Fed cut the requirement to 0%, where it has stayed. In the game it's optional: choose <b>Add the reserve rule</b> on the start screen to try it and see how it used to work.</p>
 
   <h3>Quick summary</h3>
   <table><tr><th>Tool</th><th>Move</th><th>Inflation</th><th>Unemployment</th></tr>
@@ -789,6 +793,7 @@ let toolsFrom=null;
 const showTools=from=>{toolsFrom=from||null;if(from)$(from).classList.remove("on");$("toolsBox").classList.add("on");$("toolsClose").focus({preventScroll:true});$("toolsBox").scrollTop=0};
 const hideTools=()=>{$("toolsBox").classList.remove("on");if(toolsFrom){$(toolsFrom).classList.add("on");toolsFrom=null;$("startBtn").focus()}else $("toolsBtn").focus()};
 $("toolsBtn").addEventListener("click",()=>showTools());
+document.addEventListener("click",e=>{if(e.target.closest("[data-why]"))showTools()});
 $("toolsLink").addEventListener("click",()=>showTools("howTo"));
 $("toolsClose").addEventListener("click",hideTools);
 $("toolsBox").addEventListener("click",ev=>{if(ev.target.id==="toolsBox")hideTools()});
