@@ -144,6 +144,13 @@ th{font-size:14px;color:var(--mute);font-weight:600}
 td.n,th.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
 .empty{color:var(--mute);padding:12px 0}
 .foot{font-size:14px;color:var(--mute);grid-column:1/-1}.foot.copy{margin-top:-6px;font-size:13px}
+.rbn{position:fixed;left:50%;top:20%;transform:translate(-50%,-24px) scale(.92);opacity:0;pointer-events:none;z-index:8;background:#14213d;color:#fff;border-radius:16px;padding:16px 30px;text-align:center;box-shadow:0 12px 40px #0006;transition:opacity .35s,transform .35s;max-width:90vw;border:3px solid #ffd34d}
+.rbn.on{opacity:1;transform:translate(-50%,0) scale(1)}
+.rbn small{display:block;letter-spacing:.14em;text-transform:uppercase;font-size:.8rem;font-weight:700;color:#ffd34d}
+.rbn b{display:block;white-space:nowrap;font-size:clamp(1.5rem,5vw,2.5rem);line-height:1.15;margin:2px 0}
+.rbn span{display:block;font-size:.95rem;opacity:.92}
+.rbn.em{border-color:#dc2f45}.rbn.em small{color:#ff8a98}
+@media(prefers-reduced-motion:reduce){.rbn{transition:opacity .2s;transform:translate(-50%,0)}}
 .over{position:fixed;inset:0;background:#14213d99;display:none;align-items:flex-start;justify-content:center;padding:16px;z-index:9;overflow-y:auto}
 .over.on{display:flex}
 .ch{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:6px 0 12px}
@@ -302,6 +309,7 @@ td.n,th.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
   <div class="lv" id="lv"></div>
   <button class="go" id="startBtn">Start my term</button>
 </div></div>
+<div class="rbn" id="rbn" role="status" aria-live="assertive"></div>
 <div class="over" id="over" role="dialog" aria-modal="true" aria-labelledby="vh"><div class="card"><h2 id="vh"></h2><p id="vp"></p><div class="grade" id="vg"></div><div class="sum" id="vs"></div><button class="go" id="again">Serve another term</button></div></div>
 <script>
 {
@@ -504,6 +512,7 @@ knock(t0){const c=this.ac();if(!c)return;const n=c.sampleRate*0.12,b=c.createBuf
 gavel(){this.knock(0);this.knock(0.22)},
 alert(){for(let i=0;i<3;i++){this.tone(880,i*0.5,0.22,"square",0.06);this.tone(660,i*0.5+0.25,0.22,"square",0.06)}},
 tick(pi){this.tone(500+Math.max(0,Math.min(8,pi))*70,0,0.06,"triangle",0.06)},
+chime(){[784,1047].forEach((f,i)=>this.tone(f,i*0.14,0.3,"triangle",0.12))},
 result(good){(good?[523,659,784]:[440,349]).forEach((f,i)=>this.tone(f,i*0.12,0.35,"sine",0.16))},
 final(good){(good?[523,659,784,1047]:[392,370,349,330]).forEach((f,i)=>this.tone(f,i*0.2,good?0.45:0.5,good?"triangle":"sawtooth",good?0.18:0.07))}
 };
@@ -550,7 +559,7 @@ S.q++;seal();
 $("after").textContent="In the papers: "+h;
 const better=loss(row)<=loss(prev);
 pick=last().r;pickB=0;pickRR=gRR(last());
-if(row.pi>LV().piMax||row.u>LV().uMax)end(true);else if(S.q>=TERM)end(false);else{snd.result(better);const em=S.ev.find(v=>v.at===S.q&&ALL[v.i].em);if(em)setTimeout(()=>snd.alert(),700)}
+if(row.pi>LV().piMax||row.u>LV().uMax)end(true);else if(S.q>=TERM)end(false);else{snd.result(better);const em=S.ev.find(v=>v.at===S.q&&ALL[v.i].em);if(em)setTimeout(()=>snd.alert(),700);setTimeout(announceRound,1300)}
 render();
 }
 function evDesc(e){
@@ -764,6 +773,16 @@ $("scene").innerHTML=`<svg id="scsvg" viewBox="0 0 1200 180" preserveAspectRatio
   </svg>`;
 }
 let bubT;
+let rbT;
+function announceRound(){
+if(!S||S.over||busy)return;
+const r=$("rbn"),n=S.q+1,now=S.ev.find(v=>v.at===S.q),em=now&&ALL[now.i].em;
+const tag=em?"Breaking news":n===TERM?"Final meeting":n===1?"Your term begins":n===TERM/2+1?"Halfway there":"Next meeting";
+const el=(t,x)=>{const e=document.createElement(t);e.textContent=x;return e};
+r.className="rbn"+(em?" em":"");r.replaceChildren(el("small",tag),el("b",`Meeting ${n} of ${TERM}`),el("span",lab(S.q)+(now?" · "+ALL[now.i].h:"")));
+void r.offsetWidth;r.classList.add("on");if(!em)snd.chime();
+clearTimeout(rbT);rbT=setTimeout(()=>r.classList.remove("on"),2800);
+}
 function sceneAnnounce(m,bm,drr){
 const t=$("sbt"),b=$("sbub"),sc=$("scene");if(!t)return;
 t.textContent=m>0?"Rates go up!":m<0?"Rates come down!":bm>0?"We're buying bonds!":bm<0?"We're selling bonds!":drr>0?"Reserves go up!":drr<0?"Reserves come down!":"Rates stay put";
@@ -807,10 +826,10 @@ $("toolsLink").addEventListener("click",()=>showTools("howTo"));
 $("toolsClose").addEventListener("click",hideTools);
 $("toolsBox").addEventListener("click",ev=>{if(ev.target.id==="toolsBox")hideTools()});
 document.addEventListener("keydown",ev=>{if(ev.key==="Escape"&&$("toolsBox").classList.contains("on"))hideTools()});
-$("startBtn").addEventListener("click",()=>{$("howTo").classList.remove("on");if(lvPick!==(S.lvl||"medium")||tPick!==(S.tools||tset)){lvl=lvPick;tset=tPick;try{localStorage.setItem("fedLevel",lvl);localStorage.setItem("fedTools",tset)}catch(e){}restart()}});
+$("startBtn").addEventListener("click",()=>{$("howTo").classList.remove("on");if(lvPick!==(S.lvl||"medium")||tPick!==(S.tools||tset)){lvl=lvPick;tset=tPick;try{localStorage.setItem("fedLevel",lvl);localStorage.setItem("fedTools",tset)}catch(e){}restart()}setTimeout(announceRound,250)});
 const restart=()=>{if(busy)return;anim=null;showD=false;busy=false;$("explain").classList.remove("on");open="";fresh();pick=last().r;pickB=0;pickRR=gRR(last());$("after").textContent="";$("over").classList.remove("on");render();seal()};
-$("restart").addEventListener("click",restart);
-$("again").addEventListener("click",restart);
+$("restart").addEventListener("click",()=>{restart();setTimeout(announceRound,250)});
+$("again").addEventListener("click",()=>{restart();setTimeout(announceRound,250)});
 function start(d){if(d&&d.hist&&d.log){S=d;S.ev=(S.ev||[]).filter(v=>ALL[v.i]);S.over=!!d.over||S.q>=TERM}else{fresh();showHow()}pick=last().r;pickB=0;pickRR=gRR(last());render();seal()}
 function addStories(list){
 const num=a=>Array.isArray(a)?a.slice(0,4).map(x=>Math.max(-1.5,Math.min(1.5,+x||0))):[];
