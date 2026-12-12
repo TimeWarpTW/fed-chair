@@ -29,7 +29,12 @@ body{background:var(--bg);color:var(--ink);font:17px/1.5 Lexend,system-ui,sans-s
 .prog i{width:10px;height:8px;border-radius:2px;background:#ffffff40}
 .prog i.d{background:var(--goal)}.prog i.c{background:#fff}
 .help{background:#fff;color:var(--band);border:0}
-.scene{height:clamp(120px,15vw,190px);background:#cfe5ff;overflow:hidden}
+.scene{height:clamp(120px,15vw,190px);background:#cfe5ff;overflow:hidden;position:relative}
+.scene .mood{transition:opacity 2.5s}.scene .wk{transition:opacity 1.5s}
+.scene .cloud ellipse,.scene .sun{transition:fill 2.5s,opacity 2.5s}
+.scene.gloom .cloud ellipse{fill:#aab3c0}
+.mcap{position:absolute;left:10px;top:8px;background:#14213dcc;color:#fff;font-size:.8rem;font-weight:600;padding:4px 10px;border-radius:999px;max-width:70%;opacity:0;transition:opacity 1s;pointer-events:none}
+.mcap.on{opacity:1}
 .scene svg{display:block;width:100%;height:100%;overflow:visible}
 .scene .win{fill:#9fb4d6;transition:fill .4s}
 .scene.lit .win{fill:#ffe27a}
@@ -748,9 +753,10 @@ $("scene").innerHTML=`<svg id="scsvg" viewBox="0 0 1200 180" preserveAspectRatio
   <defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a9d4ff"/><stop offset="1" stop-color="#e8f4ff"/></linearGradient>
   <linearGradient id="marble" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#dfe3ec"/></linearGradient></defs>
   <rect x="-3000" width="7200" height="180" fill="url(#sky)"/>
-  <circle cx="1060" cy="40" r="24" fill="#ffe27a"/><circle cx="1060" cy="40" r="34" fill="#ffe27a" opacity=".25"/>
+  <circle class="sun" id="sun1" cx="1060" cy="40" r="24" fill="#ffe27a"/><circle class="sun" id="sun2" cx="1060" cy="40" r="34" fill="#ffe27a" opacity=".25"/>
   ${cloud(34,1,70,10)}${cloud(58,0.7,95,50)}${cloud(24,0.85,120,85)}${cloud(70,0.6,85,30)}
   <g class="bird" style="animation-duration:40s"><path d="M0 30 q6 -6 12 0 q6 -6 12 0" fill="none" stroke="#14213d" stroke-width="2"/><path d="M30 42 q5 -5 10 0 q5 -5 10 0" fill="none" stroke="#14213d" stroke-width="2"/></g>
+  <rect id="mHaze" class="mood" x="-3000" width="7200" height="146" fill="#c2531f" opacity="0"/><rect id="mGrey" class="mood" x="-3000" width="7200" height="146" fill="#6b7789" opacity="0"/>
   <rect x="-3000" y="146" width="7200" height="34" fill="#8fd07a"/>
   <path d="M380 180 L430 150 H770 L820 180 Z" fill="#e8e2d4"/>
   ${[90,170,250,330].map((x,i)=>tree(x,[1,1.2,0.9,1.1][i])).join("")}${[870,950,1030,1110].map((x,i)=>tree(x,[1.1,0.9,1.2,1][i])).join("")}${[-640,-540,-430,-330,-220,-110,10,1190,1300,1410,1520,1630,1740,1840].map((x,i)=>tree(x,[1,1.2,0.9,1.1,1,0.85,1.15][i%7])).join("")}
@@ -768,9 +774,31 @@ $("scene").innerHTML=`<svg id="scsvg" viewBox="0 0 1200 180" preserveAspectRatio
   <path fill="#dc2f45"><animate attributeName="d" dur="1.6s" repeatCount="indefinite" values="M601 10 q10 -4 20 0 t20 0 v16 q-10 -4 -20 0 t-20 0 z;M601 10 q10 4 20 0 t20 0 v16 q-10 4 -20 0 t-20 0 z;M601 10 q10 -4 20 0 t20 0 v16 q-10 -4 -20 0 t-20 0 z"/></path>
   <path stroke="#fff" stroke-width="2" fill="none"><animate attributeName="d" dur="1.6s" repeatCount="indefinite" values="M601 17 q10 -4 20 0 t20 0;M601 17 q10 4 20 0 t20 0;M601 17 q10 -4 20 0 t20 0"/></path>
   <rect x="601" y="10" width="13" height="9" fill="#1756c9"/>
-  ${walker("#1756c9",26,0)}${walker("#dc2f45",34,12,1)}${walker("#e8790c",30,20)}${walker("#16935b",40,5,1)}
+  ${[["#1756c9",26,0],["#dc2f45",34,12,1],["#e8790c",30,20],["#16935b",40,5,1],["#7b3fc4",29,8,1],["#0e8fa8",37,26]].map((a,i)=>`<g class="wk" id="wk${i}">${walker(...a)}</g>`).join("")}
+  <rect id="mDark" class="mood" x="-3000" width="7200" height="180" fill="#1a0f08" opacity="0"/>
   <g id="sbub" class="sbub"><path d="M690 10 h170 a10 10 0 0 1 10 10 v22 a10 10 0 0 1 -10 10 h-150 l-22 14 l6 -14 h-4 a10 10 0 0 1 -10 -10 v-22 a10 10 0 0 1 10 -10z" fill="#fff" stroke="#14213d" stroke-width="2.5"/><text id="sbt" x="775" y="37" text-anchor="middle" font-family="Lexend,sans-serif" font-weight="800" font-size="16" fill="#1756c9"></text></g>
-  </svg>`;
+  </svg><div class="mcap" id="mcap" aria-live="polite"></div>`;
+}
+function sceneMood(){
+if(!S||!$("mHaze"))return;
+const a=last(),cl=v=>Math.max(0,Math.min(1,v));
+const hot=cl((a.pi-2.2)/3.8),cold=cl((1.4-a.pi)/2),jobs=cl((a.u-NATU-0.4)/2.5);
+$("mHaze").setAttribute("opacity",(0.5*hot).toFixed(3));
+$("mDark").setAttribute("opacity",(0.3*hot+0.15*jobs).toFixed(3));
+$("mGrey").setAttribute("opacity",(0.45*jobs+0.35*cold).toFixed(3));
+const sc=hot>0.25?"#ffa64d":"#ffe27a";$("sun1").setAttribute("fill",sc);$("sun2").setAttribute("fill",sc);
+$("sun1").setAttribute("opacity",(1-0.6*Math.max(jobs,cold)).toFixed(2));
+$("scene").classList.toggle("gloom",jobs>0.25||cold>0.4);
+const n=a.u<NATU-0.3?6:a.u<NATU+0.6?4:a.u<NATU+1.4?3:a.u<NATU+2.3?2:1;
+for(let i=0;i<6;i++)$("wk"+i).style.opacity=i<n?1:0;
+const msg=[];
+if(hot>0.15)msg.push("Inflation is high, so the sky is hazy");
+if(cold>0.12)msg.push("Inflation is too low, so the economy feels sluggish");
+if(jobs>0.12)msg.push("Fewer people have jobs, so the streets are quieter");
+if(!msg.length&&Math.abs(a.pi-2)<0.5&&Math.abs(a.u-NATU)<0.6)msg.push("Sunny skies: both goals are close");
+else if(!msg.length&&a.u<NATU-0.3)msg.push("Jobs are plentiful, so the streets are busy");
+const c=$("mcap");c.textContent=msg.join(" · ");c.classList.toggle("on",msg.length>0);
+$("scsvg").setAttribute("aria-label","The Federal Reserve building. "+(msg.join(". ")||"A normal day")+".");
 }
 let bubT;
 let rbT;
@@ -795,7 +823,7 @@ buildScene();
 const scRO=new ResizeObserver(()=>{const e=$("scene"),v=$("scsvg");if(e&&v&&e.clientHeight)v.setAttribute("preserveAspectRatio",e.clientWidth/e.clientHeight>1200/180?"xMidYMax meet":"xMidYMax slice")});
 scRO.observe($("scene"));
 function whyCard(){const w=$("why"),x=S.log[S.log.length-1];const on=!!(x&&x.why)&&!busy;w.classList.toggle("on",on);if(on)w.innerHTML=x.why}
-function render(){stats();news();lever();logT();whyCard();draw()}
+function render(){stats();news();lever();logT();whyCard();draw();sceneMood()}
 $("rate").addEventListener("input",e=>{if(busy)return;showD=false;pick=+e.target.value;lever()});
 $("bonds").addEventListener("click",e=>{const b=e.target.closest("button");if(!b||busy)return;showD=false;pickB=+b.dataset.b;lever()});
 $("rrm").addEventListener("click",()=>{if(busy)return;showD=false;pickRR--;lever()});
