@@ -292,8 +292,8 @@ td.n,th.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
     <li>Your two goals: <b>inflation near 2%</b> and <b>unemployment near 4%</b>.</li>
     <li>At each meeting, read the news, then move the <b>interest rate</b> up or down by up to 1 point.</li>
     <li><b>Raise</b> the rate to cool prices (but fewer jobs). <b>Lower</b> it to create jobs (but prices may rise).</li>
-    <li>Changes take a few meetings to work. Plan ahead!</li>
-    <li>Choose your tools below. <b>Rate + Treasury bonds</b> matches the real Fed today: like the real Fed, bond buying only unlocks in a crisis, and bond selling only during a big rate-hike cycle. You can also add the <b>reserve requirement</b>, an old tool the Fed stopped using in 2020, or keep it simple with the <b>interest rate only</b>.</li>
+    <li>Changes take about a year (3 to 8 meetings) to fully work. Plan ahead!</li>
+    <li>Choose your tools below. Today the real Fed steers the economy mainly with the <b>interest rate</b>. It buys or sells <b>Treasury bonds</b> only in emergencies, like a severe crisis, or during a major rate-hike cycle. <b>Rate + Treasury bonds</b> works the same way: bond buying unlocks only in a crisis, and bond selling only during a big rate-hike cycle. You can also add the <b>reserve requirement</b>, an old tool the Fed stopped using in 2020, or keep it simple with the <b>interest rate only</b>.</li>
   </ol>
   <p>Stay close to both goals and you'll be reappointed. <button class="linkb" id="toolsLink">How do the Fed's tools affect inflation and jobs?</button></p>
   <b>Choose your tools</b>
@@ -790,7 +790,7 @@ $("stats").addEventListener("click",e=>{const b=e.target.closest(".q");if(!b)ret
 let lvPick=lvl,tPick=tset;
 function lvUI(){
 $("lv").innerHTML=Object.entries(LEVELS).map(([k,v])=>`<button data-l="${k}" aria-pressed="${lvPick===k}">${v.name}<small>${v.note}</small></button>`).join("");
-$("tset").innerHTML=[["rate","Interest rate only","The simplest way to play"],["rb","Rate + Treasury bonds","The tools the Fed uses today"],["all","Add the reserve rule","An old tool the Fed stopped using in 2020"]].map(([k,n,t])=>`<button data-t="${k}" aria-pressed="${tPick===k}">${n}<small>${t}</small></button>`).join("");
+$("tset").innerHTML=[["rate","Interest rate only","The simplest way to play"],["rb","Rate + Treasury bonds","Like the Fed today: bonds for emergencies only"],["all","Add the reserve rule","An old tool the Fed stopped using in 2020"]].map(([k,n,t])=>`<button data-t="${k}" aria-pressed="${tPick===k}">${n}<small>${t}</small></button>`).join("");
 const mid=S&&S.log.length&&!S.over,chg=lvPick!==S.lvl||tPick!==(S.tools||tset);
 $("startBtn").textContent=mid&&chg?"Start a new term with these choices":mid?"Back to my term":"Start my term";
 }
