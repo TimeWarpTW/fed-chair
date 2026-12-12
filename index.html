@@ -82,7 +82,7 @@ main{max-width:1240px;margin:0 auto;padding:18px max(3vw,16px) 40px;display:grid
 #svg text{font:14px Lexend,system-ui,sans-serif;fill:var(--mute);paint-order:stroke;stroke:#fff;stroke-width:4px}
 .key{display:flex;flex-wrap:wrap;gap:6px 16px;margin:6px;font-size:14px;color:var(--mute)}
 .key i{display:inline-block;width:20px;height:4px;vertical-align:middle;margin-right:6px;border-radius:2px}
-.side,.colL{display:flex;flex-direction:column;gap:16px}
+.side,.colL,.mid{display:flex;flex-direction:column;gap:16px}
 .news{background:var(--soft);border-radius:16px;padding:16px}
 .news small{color:var(--mute);font-size:14px}
 .news .real{display:inline-block;margin-left:8px;padding:2px 10px;border-radius:999px;background:#fff3c4;color:#7a5a00;font-size:13px;font-weight:600}
@@ -185,7 +185,50 @@ td.n,th.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
 .ph .mv span{white-space:nowrap}
 .up{color:#a3172b}.dn{color:#0b6b40}
 .lesson{background:#fff8d6;border-radius:10px;padding:10px 12px}
-@media(max-width:760px){main{grid-template-columns:minmax(0,1fr)}.side,.colL{display:contents}.stats{order:1}.explain{order:2}.why{order:3}.news{order:4}.chart{order:5}.lever{order:6}.log{order:7}.foot{order:8}.foot.copy{order:9}.fig{min-height:300px}}
+@media(min-width:1024px) and (max-width:1199px){
+.top{padding:10px 20px}.top h1{font-size:28px}.top p{font-size:14px}
+.mtg{display:flex;align-items:center;gap:8px;padding:5px 12px}.mtg b{display:inline;font-size:18px}.mtg .prog,.mtg .lvchip{margin-top:0}
+.help{min-height:38px;font-size:15px;padding:4px 12px}
+.scene{height:clamp(80px,11vh,120px)}
+main{padding-top:12px}
+.fig{min-height:300px}
+}
+@media(min-width:1200px){
+.top{padding:8px 24px;flex-wrap:nowrap}
+.top h1{font-size:28px}.top p{font-size:14px;margin-top:2px}
+.tr{gap:10px;flex-wrap:nowrap}
+.mtg{display:flex;align-items:center;gap:10px;padding:5px 12px}
+.mtg b{display:inline;font-size:19px}.mtg .prog{margin-top:0}.mtg .lvchip{margin-top:0}
+.help{min-height:38px;font-size:15px;padding:4px 12px}
+.scene{height:clamp(80px,11vh,120px)}
+main{max-width:1640px;padding:12px 20px 30px;gap:12px 16px;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr) minmax(0,.95fr);align-items:start}
+.side{display:contents}
+.colL{grid-column:1;gap:12px;min-height:calc(100vh - 68px - clamp(80px,11vh,120px) - 24px)}
+.mid{grid-column:2;gap:12px}.news{padding:12px}
+.lever{grid-column:3;padding:12px 14px}
+.stats{grid-template-columns:1.35fr 1.35fr 1fr;gap:10px}.stats.four{grid-template-columns:1.35fr 1.35fr 1fr 1fr}
+.stats .st,.stats.four .st{grid-column:auto}
+.stats.two{grid-template-columns:repeat(6,minmax(0,1fr))}.stats.two .st{grid-column:span 2}.stats.two .st.infl,.stats.two .st.job{grid-column:span 3}
+.st{padding:8px 8px 8px 10px;border-left-width:6px;border-radius:12px}
+.st .hd{gap:4px}.st small{font-size:clamp(12px,.95vw,14px)}.st .q{width:24px;height:24px;min-height:24px;font-size:13px}
+.st b{font-size:clamp(24px,2.1vw,34px)}.st .goal{font-size:12px}
+.chart{flex:1;display:flex;flex-direction:column;padding:8px 10px 4px}
+.chart h2{font-size:19px}
+.fig{flex:1;min-height:220px}
+.news .pic{height:96px}
+.news h2{font-size:20px}.news p{font-size:15px}
+.hint{font-size:14px;padding:8px 10px}
+.why{padding:8px 12px}
+.why h2{font-size:17px;margin-bottom:4px}.wcols{gap:8px;grid-template-columns:minmax(0,1fr)}.wcols h3{font-size:14px;margin-bottom:2px}
+.wcols li{font-size:13px;line-height:1.3;padding:4px 0}.wcols li:nth-child(n+3){display:none}
+.wnote{display:none}
+.now{margin-bottom:4px}.chg{margin:2px 0 6px}
+.big{font-size:42px}
+.dpic.on{height:84px}
+.bstat{font-size:13px;padding:6px 10px}
+.go{margin-top:10px;min-height:50px}
+}
+@media(max-width:760px){main{grid-template-columns:minmax(0,1fr)}.side,.colL,.mid{display:contents}.stats{order:1}.explain{order:2}.why{order:3}.news{order:4}.chart{order:5}.lever{order:6}.log{order:7}.foot{order:8}.foot.copy{order:9}.fig{min-height:300px}}
 @media(max-width:600px){.stats{grid-template-columns:minmax(0,1fr)}.stats .st,.stats.two .st.infl,.stats.two .st.job,.stats.four .st{grid-column:auto}.wcols{grid-template-columns:minmax(0,1fr)}.st b{display:inline;margin-right:8px}table{font-size:14px}th,td{padding:6px 4px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--rule)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:2px 0;text-align:right}.stack td::before{content:attr(data-l);color:var(--mute);text-align:left}}
 </style>
 </head>
@@ -205,7 +248,6 @@ td.n,th.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
   <div class="colL">
   <section class="stats" id="stats" aria-live="polite"></section>
   <div class="explain" id="explain" aria-live="polite"></div>
-  <section class="why" id="why" aria-live="polite"></section>
   <section class="chart">
     <h2 id="chartTitle">The economy so far</h2>
     <div class="key"><span><i style="background:var(--infl)"></i>Inflation</span><span><i style="background:var(--job)"></i>Unemployment</span><span><i style="background:var(--ink)"></i>Interest rate</span><span><i style="background:var(--goal);height:10px"></i>Inflation goal (2%)</span></div>
@@ -213,6 +255,7 @@ td.n,th.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
   </section>
   </div>
   <aside class="side">
+    <div class="mid">
     <article class="news">
       <div class="breaking" id="brk">BREAKING: National emergency</div>
       <div class="pic" id="npic"></div>
@@ -222,6 +265,8 @@ td.n,th.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
       <p id="np"></p>
       <div class="hint" id="hint"></div>
     </article>
+    <section class="why" id="why" aria-live="polite"></section>
+    </div>
     <div class="lever">
       <h3>Set the interest rate</h3>
       <p class="now" id="nowRate"></p>
